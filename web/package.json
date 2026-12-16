@@ -9,8 +9,11 @@
     "dev": "vite",
     "prebuild": "npm run sync",
     "build": "vue-tsc --noEmit && vite build",
+    "postbuild": "node scripts/place-cms.mjs",
     "prebuild:artifact": "npm run sync",
     "build:artifact": "vite build --mode artifact && node scripts/build-artifact.mjs",
+    "prebuild:admin-demo": "npm run sync",
+    "build:admin-demo": "VITE_ADMIN_DEMO=1 vite build --mode admin-demo && node scripts/build-artifact.mjs admin",
     "preview": "vite preview",
     "typecheck": "vue-tsc --noEmit",
     "check": "node ../scripts/check.mjs"
@@ -19,6 +22,7 @@
     "@fontsource-variable/bodoni-moda": "^5.3.0",
     "@fontsource-variable/jost": "^5.3.0",
     "lucide-vue-next": "^1.0.0",
+    "qrcode": "^1.5.4",
     "vue": "^3.5.43",
     "vue-router": "^5.4.0"
   },
