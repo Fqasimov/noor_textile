@@ -6,6 +6,21 @@
   front, high contrast, and nothing animated that delays a number appearing.
 */
 
+
+/*
+ * Bodoni Moda and Jost ship without ə and Ə. These two-letter supplements, built by
+ * scripts/fonts/build_fonts.py from each font's own turned "e", fill the gap under
+ * the same family names, so the browser uses them for those letters only.
+ */
+@font-face { font-family: "Bodoni Moda Variable"; src: url("../assets/fonts/bodoni-moda-schwa-460.woff2") format("woff2"); font-weight: 400 559; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Bodoni Moda Variable"; src: url("../assets/fonts/bodoni-moda-schwa-600.woff2") format("woff2"); font-weight: 560 900; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url("../assets/fonts/bodoni-moda-schwa-460.woff2") format("woff2"); font-weight: 400 559; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url("../assets/fonts/bodoni-moda-schwa-600.woff2") format("woff2"); font-weight: 560 900; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Jost Variable"; src: url("../assets/fonts/jost-schwa-400.woff2") format("woff2"); font-weight: 100 499; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Jost Variable"; src: url("../assets/fonts/jost-schwa-600.woff2") format("woff2"); font-weight: 500 900; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("../assets/fonts/jost-schwa-400.woff2") format("woff2"); font-weight: 100 499; unicode-range: U+0259, U+018F; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("../assets/fonts/jost-schwa-600.woff2") format("woff2"); font-weight: 500 900; unicode-range: U+0259, U+018F; font-display: swap; }
+
 :root{
   --bg:        #F7F6F4;   /* a shade off white, so cards stand out */
   --surface:   #FFFFFF;

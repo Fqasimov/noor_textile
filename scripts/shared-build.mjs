@@ -72,11 +72,17 @@ export const FILES = [
   },
   {
     path: 'app/lib/fallbackCatalogue.ts',
-    build: () => HEADER('catalogue.json') + `// The app's copy for a first launch with no signal.\nimport type { Catalogue } from "./catalogueTypes";\n\nexport const fallbackCatalogue: Catalogue = ${JSON.stringify(catalogueAsApi(), null, 2)};\n`,
+    build: () => HEADER('catalogue.json') + `// The app's copy for a first launch with no signal.\nimport type { CatalogueResponse } from "./api";\n\nexport const fallbackCatalogue: CatalogueResponse = ${JSON.stringify({ ...catalogueAsApi(), currency: 'AZN' }, null, 2)};\n`,
   },
   {
     path: 'app/lib/brand.ts',
     build: () => HEADER('brand.json') + `export const brand = ${JSON.stringify(strip(read('brand.json')), null, 2)} as const;\n`,
+  },
+  {
+    // The wordmark's vectors are drawn once, for the website; the app draws the same paths.
+    path: 'app/components/logoPaths.ts',
+    build: () => `// GENERATED from web/src/logo/logo-paths.ts by \`npm run sync\`. Do not edit.\n` +
+      readFileSync(join(ROOT, 'web/src/logo/logo-paths.ts'), 'utf8'),
   },
   {
     path: 'app/theme/palette.ts',

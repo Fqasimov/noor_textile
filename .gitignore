@@ -14,3 +14,4 @@ video/out
 web/public/images/products/
 app/assets/products/*.jpg
 dist-admin-demo
+scripts/fonts/.build/
