@@ -1,0 +1,9 @@
+{
+  "_": "Delivery areas, the single source. Edit here, run `npm run sync`, and the API's seed and the clients change together. The admin panel's fee is the authority once seeded.",
+  "_fee": "A PAIR [low, high] in whole manats. PLACEHOLDERS: Noor Textile has not supplied its delivery areas or fees yet. Both are editable in the admin panel (Çatdırılma); confirm them before taking orders.",
+  "zones": [
+    { "id": "baki", "fee": [0, 0], "az": "Bakı şəhəri", "ru": "Город Баку", "en": "Baku city" },
+    { "id": "abseron", "fee": [0, 0], "az": "Abşeron", "ru": "Апшерон", "en": "Absheron" },
+    { "id": "regionlar", "fee": [0, 0], "az": "Regionlar", "ru": "Регионы", "en": "Regions" }
+  ]
+}

@@ -1,0 +1,2251 @@
+{
+  "_": "The catalogue — the one written copy. Edit here, run `npm run sync` at the repository root. See shared/README.md.",
+  "_truth": "The DATABASE is the authority, not this file. /api/catalogue serves what the shop has actually set, and both surfaces prefer it. This is what seeds a fresh database, and what a customer with no signal sees; treat any disagreement with the API as the API being right.",
+  "_money": "price_minor is qəpik — 6500 is 65.00 AZN. unit_kind is kg, g or pc and drives the per-kilo badge; unit_qty is in that unit.",
+  "categories": [
+    {
+      "id": "smoked",
+      "sort": 10,
+      "names": {
+        "az": "Hisə verilmiş",
+        "ru": "Копчёности",
+        "en": "Smoked Fish"
+      }
+    },
+    {
+      "id": "fresh",
+      "sort": 20,
+      "names": {
+        "az": "Təzə balıqlar",
+        "ru": "Свежая рыба",
+        "en": "Fresh Fish"
+      }
+    },
+    {
+      "id": "seafood",
+      "sort": 30,
+      "names": {
+        "az": "Dəniz məhsulları",
+        "ru": "Морепродукты",
+        "en": "Seafood"
+      }
+    },
+    {
+      "id": "poultry",
+      "sort": 40,
+      "names": {
+        "az": "Toyuq və ət",
+        "ru": "Мясо и птица",
+        "en": "Poultry & Meat"
+      }
+    },
+    {
+      "id": "cheese",
+      "sort": 50,
+      "names": {
+        "az": "Pendir və süd",
+        "ru": "Сыры и молочное",
+        "en": "Cheese & Dairy"
+      }
+    },
+    {
+      "id": "pantry",
+      "sort": 60,
+      "names": {
+        "az": "Xəmir və şirniyyat",
+        "ru": "Выпечка и сладости",
+        "en": "Pastry & Pantry"
+      }
+    },
+    {
+      "id": "souslar",
+      "sort": 70,
+      "names": {
+        "az": "Souslar",
+        "ru": "Соусы",
+        "en": "Sauces"
+      }
+    },
+    {
+      "id": "diger",
+      "sort": 80,
+      "names": {
+        "az": "Digər",
+        "ru": "Другие",
+        "en": "Others"
+      }
+    },
+    {
+      "id": "avropa-pendirleri",
+      "sort": 90,
+      "names": {
+        "az": "Avropa Pendirləri",
+        "ru": "Европейские сыры",
+        "en": "European cheese"
+      }
+    },
+    {
+      "id": "kuruler",
+      "sort": 100,
+      "names": {
+        "az": "Kürü",
+        "ru": "Икра",
+        "en": "Caviar"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "smoked-salmon",
+      "category_id": "smoked",
+      "price_minor": 6500,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 10,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş Qızıl balıq (Smoked Salmon)",
+          "description": "Soyuq üsulla hisə verilmiş Norveç qızıl balıq, nazik dilimlənmiş və ya bütov şəkildə sifarış olunur.\nMinimum Sifariş Miqdarı 300 qr.\nBakida hise verilir.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Лосось холодного копчения",
+          "description": "Норвежский лосось холодного копчения; в наличии — нарезанный или целым куском.\nМинимальный заказ: 300 г.\nКопчение: Баку.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Smoked Salmon",
+          "description": "Cold-smoked Norwegian salmon; available sliced ​​or whole.\nMinimum order quantity: 300g.\nSmoked in Baku.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "smoked-beluga",
+      "category_id": "smoked",
+      "price_minor": 11000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 20,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş beluqa",
+          "description": "Soyuq hisə verilmiş beluqa balığı \nBütov ya dilimlınmiş halda təqdim sifariş etmək mumkundur",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Белуга копчёная",
+          "description": "Белуга холодного копчения\nДоступна для заказа целиком или в нарезке.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Smoked Beluga",
+          "description": "Cold-smoked beluga sturgeon\nAvailable to order whole or sliced.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "smoked-dorado",
+      "category_id": "smoked",
+      "price_minor": 1500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 30,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş dorado",
+          "description": "Bütöv hisə verilmiş dorado — zərif, az duzlu.",
+          "unit_label": "1 ədəd"
+        },
+        "ru": {
+          "name": "Дорадо копчёная",
+          "description": "Дорадо целиком, копчёная на твёрдых породах дерева — нежная, слабосолёная.",
+          "unit_label": "1 шт"
+        },
+        "en": {
+          "name": "Smoked Dorado",
+          "description": "Sea bream smoked whole over hardwood — delicate, lightly salted.",
+          "unit_label": "1 piece"
+        }
+      }
+    },
+    {
+      "id": "smoked-trout",
+      "category_id": "smoked",
+      "price_minor": 900,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 40,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş forel",
+          "description": "Bütöv hisə verilmiş forel — hər gün üçün sevimli seçim.",
+          "unit_label": "1 ədəd"
+        },
+        "ru": {
+          "name": "Форель копчёная",
+          "description": "Форель целиком горячего копчения — ежедневный фаворит коптильни.",
+          "unit_label": "1 шт"
+        },
+        "en": {
+          "name": "Smoked Trout",
+          "description": "Whole smoked trout — the everyday favourite of the smoke house.",
+          "unit_label": "1 piece"
+        }
+      }
+    },
+    {
+      "id": "salmon-steaks",
+      "category_id": "fresh",
+      "price_minor": 6000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 50,
+      "translations": {
+        "az": {
+          "name": "Norveç Salmon Balığı (Qızıl Balıq)",
+          "description": "Yüksək keyfiyyətli Norveç salmon balığı – steyk və antrikot kəsimində təqdim olunur. Zərif dadı və yüksək qida dəyəri ilə seçilir, sağlam və ləzzətli seçimdir.  1 steyk 300-500 qram arası olur.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Стейки лосося",
+          "description": "Стейки лосося на кости, режем под заказ, привозим на льду. В 1 кг обычно 2–3 стейка, каждый по 300–500 г.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Salmon Steaks",
+          "description": "Bone-in salmon steaks cut to order, delivered on ice. About 2–3 steaks per kilo, each 300–500 g.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "beluga-steaks",
+      "category_id": "fresh",
+      "price_minor": 5500,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 60,
+      "translations": {
+        "az": {
+          "name": "Beluqa steyki",
+          "description": "Qalın nərə balığı steyki — sıx, ətli, qril üçün ideal.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Стейки белуги",
+          "description": "Толстые осетровые стейки — плотные, мясистые, созданы для гриля.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Beluga Steaks",
+          "description": "Thick sturgeon steaks — firm, meaty, made for the grill.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "fresh-dorado",
+      "category_id": "fresh",
+      "price_minor": 2600,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 70,
+      "translations": {
+        "az": {
+          "name": "Dorado (Çupra)",
+          "description": "Bütöv dorado, sifarişlə, təmizlənir.\n1 baliq 400 - 600 və ya 600 - 800 qr olur",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Дорадо",
+          "description": "Дорадо целиком, чистим и потрошим по запросу.\n1 рыба весит либо 400 - 600 гр, либо 600 - 800 гр",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Dorado",
+          "description": "Whole sea bream (dorado), cleaned to order.\nEach fish weighs 400–600 g or 600–800 g.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "fresh-levrek",
+      "category_id": "fresh",
+      "price_minor": 2900,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 80,
+      "translations": {
+        "az": {
+          "name": "Levrek",
+          "description": "Bütöv Levrek, sifarişlə, təmizlənir.\n1 baliq 400 - 600 olur.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Сибас свежий",
+          "description": "Целый сибас, очищенный по заказу.\nВес каждой рыбы — от 400 до 600 граммов.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Sea Bass",
+          "description": "Whole sea bass, cleaned to order.\nEach fish weighs between 400 and 600 grams.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "fresh-forel",
+      "category_id": "fresh",
+      "price_minor": 2000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 90,
+      "translations": {
+        "az": {
+          "name": "Forel",
+          "description": "1 ədəd bütöv forel balığı (çəki: 2,5–3,5 kq). İstəyinizə uyğun olaraq file və ya steyk formasında doğranır — balığın bütün hissələri birlikdə göndərilir.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Форель",
+          "description": "Целая форель (вес: 2,5–3,5 кг). Нарезаем на филе или стейки по вашему желанию — отправляем со всеми частями рыбы.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Trout",
+          "description": "One whole trout (weight: 2.5–3.5 kg). Cut into fillets or steaks to your preference — every part of the fish ships together.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "atlantic-lobster",
+      "category_id": "seafood",
+      "price_minor": 6000,
+      "unit_kind": "g",
+      "unit_qty": 350,
+      "is_popular": false,
+      "sort": 100,
+      "translations": {
+        "az": {
+          "name": "Atlantik omar",
+          "description": "Bütöv bişmiş Kanada omarı, qabığında dondurulmuş.",
+          "unit_label": "350 gr"
+        },
+        "ru": {
+          "name": "Атлантический лобстер",
+          "description": "Канадский лобстер целиком, варёный, замороженный в панцире.",
+          "unit_label": "350 г"
+        },
+        "en": {
+          "name": "Atlantic Lobster",
+          "description": "Whole cooked Canadian lobster, frozen in the shell.",
+          "unit_label": "350 gr"
+        }
+      }
+    },
+    {
+      "id": "octopus-salgado",
+      "category_id": "seafood",
+      "price_minor": 7200,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 110,
+      "translations": {
+        "az": {
+          "name": "Salqado osminoq",
+          "description": "Bütöv Atlantik osminoq, təmizlənmiş və qablaşdırılmış.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Осьминог Salgado",
+          "description": "Атлантический осьминог целиком, очищенный и разложенный в лотки.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Salgado Octopus",
+          "description": "Whole Atlantic octopus, cleaned and portioned in trays.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "baby-octopus",
+      "category_id": "seafood",
+      "price_minor": 2900,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 120,
+      "translations": {
+        "az": {
+          "name": "Balaca osminoq",
+          "description": "Bütöv balaca osminoq, təmizlənmiş və dondurulmuş.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Мини-осьминог",
+          "description": "Молодой осьминог целиком, очищенный и замороженный. Готовится за минуты.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Baby Octopus",
+          "description": "Whole baby octopus, cleaned and frozen. Tender in minutes.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "mussel-meat",
+      "category_id": "seafood",
+      "price_minor": 2000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 130,
+      "translations": {
+        "az": {
+          "name": "Midyə əti",
+          "description": "Qabıqdan çıxarılmış midyə əti, dondurulmuş.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Мясо мидий",
+          "description": "Очищенное мясо мидий, бланшированное и замороженное россыпью.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Mussel Meat",
+          "description": "Shelled mussel meat, blanched and frozen loose for easy cooking.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "green-mussels",
+      "category_id": "seafood",
+      "price_minor": 3900,
+      "unit_kind": "g",
+      "unit_qty": 800,
+      "is_popular": false,
+      "sort": 140,
+      "translations": {
+        "az": {
+          "name": "Yaşıl midyə",
+          "description": "Yeni Zelandiya yarım qabıqlı midyəsi — ətli və şirin.",
+          "unit_label": "800 gr"
+        },
+        "ru": {
+          "name": "Зелёные мидии, Новая Зеландия",
+          "description": "Новозеландские мидии на половинке раковины — крупные и сладкие.",
+          "unit_label": "800 г"
+        },
+        "en": {
+          "name": "NZ Greenshell Mussels",
+          "description": "New Zealand half-shell mussels — plump, sweet, restaurant grade.",
+          "unit_label": "800 g"
+        }
+      }
+    },
+    {
+      "id": "black-tiger-shrimp",
+      "category_id": "seafood",
+      "price_minor": 5900,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 150,
+      "translations": {
+        "az": {
+          "name": "Black tiger krevet, başlı",
+          "description": "8/12 ölçülü başlı black tiger krevet — iri ölçü.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Креветки блэк тайгер, с головой",
+          "description": "Креветки 8/12 с головой и в панцире — крупный калибр.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Black Tiger Prawns, Head-On",
+          "description": "Size 8/12 head-on tiger prawns — the big ones, shell-on.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "langoustine",
+      "category_id": "seafood",
+      "price_minor": 6200,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 160,
+      "translations": {
+        "az": {
+          "name": "Langustin",
+          "description": "Bütöv langustin, dənizdə dondurulmuş. Qrildə bişirin.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Лангустины",
+          "description": "Лангустины целиком, заморожены в море. Гриль на сильном огне.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Langoustine",
+          "description": "Whole langoustines, frozen at sea. Grill hard and fast.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "red-caviar",
+      "category_id": "kuruler",
+      "price_minor": 9000,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": true,
+      "sort": 170,
+      "translations": {
+        "az": {
+          "name": "Qırmızı ikra",
+          "description": "Az duzlu keta balıq kürüsü, şüşə qabda\nRusiya istehsalı\nPremium keyfiyyət",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Красная икра",
+          "description": "Слабосоленая икра кеты в стеклянной банке\nПроизведено в России\nПремиальное качество",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Red Caviar",
+          "description": "Lightly salted chum salmon roe, in a glass jar\nMade in Russia\nPremium quality",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "kalmar",
+      "category_id": "seafood",
+      "price_minor": 2600,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 180,
+      "translations": {
+        "az": {
+          "name": "Kalmar",
+          "description": "Təmizlənmiş kalmar halqaları, çiy dondurulmuş.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Кольца кальмара",
+          "description": "Очищенные кольца кальмара, сырые замороженные — жарятся за две минуты.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Squid Rings",
+          "description": "Cleaned squid rings, frozen raw — fry from frozen in two minutes.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "seafood-mix",
+      "category_id": "seafood",
+      "price_minor": 2600,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 190,
+      "translations": {
+        "az": {
+          "name": "Dəniz məhsulları qarışığı",
+          "description": "Krevet, midyə, kalmar və osminoq bir paketdə.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Морской коктейль",
+          "description": "Креветки, мидии, кальмар и осьминог в одной маринованной упаковке.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Seafood Mix",
+          "description": "Shrimp, mussels, squid and octopus in one marinated pack.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "black-mussels",
+      "category_id": "seafood",
+      "price_minor": 2000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 200,
+      "translations": {
+        "az": {
+          "name": "Qara midyə",
+          "description": "Yarım qabıqlı qara midyə — ağ şərab və sarımsaqla bişirin.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Чёрные мидии",
+          "description": "Чёрные мидии на половинке раковины — тушить с белым вином и чесноком.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Black Mussels",
+          "description": "Half-shell black mussels — steam with white wine and garlic.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "kend-colpa-700",
+      "category_id": "poultry",
+      "price_minor": 900,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 210,
+      "translations": {
+        "az": {
+          "name": "Kənd çolpası, kiçik",
+          "description": "Kənd çolpası, 700–800 qr. Sarı yağlı, təbii dadlı.",
+          "unit_label": "1 əd · 700–800 gr"
+        },
+        "ru": {
+          "name": "Деревенский цыплёнок, малый",
+          "description": "Цыплёнок свободного выгула, 700–800 г. Жёлтый жир, настоящий вкус.",
+          "unit_label": "1 шт · 700–800 г"
+        },
+        "en": {
+          "name": "Village Poussin, Small",
+          "description": "Free-range village chicken, 700–800 gr. Yellow fat, real flavour.",
+          "unit_label": "1 pc · 700–800 gr"
+        }
+      }
+    },
+    {
+      "id": "kend-colpa-800",
+      "category_id": "poultry",
+      "price_minor": 1000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 220,
+      "translations": {
+        "az": {
+          "name": "Kənd çolpası, iri",
+          "description": "Eyni kənd çolpası, 800–900 qr ölçüdə.",
+          "unit_label": "1 əd · 800–900 gr"
+        },
+        "ru": {
+          "name": "Деревенский цыплёнок, крупный",
+          "description": "Та же деревенская птица, на размер больше — 800–900 г.",
+          "unit_label": "1 шт · 800–900 г"
+        },
+        "en": {
+          "name": "Village Poussin, Large",
+          "description": "The same village bird, one size up at 800–900 gr.",
+          "unit_label": "1 pc · 800–900 gr"
+        }
+      }
+    },
+    {
+      "id": "peking-duck",
+      "category_id": "poultry",
+      "price_minor": 3000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 230,
+      "translations": {
+        "az": {
+          "name": "Pekin ördəyi",
+          "description": "Bütöv pekin ördəyi, sobaya hazır.",
+          "unit_label": "2.3 kg"
+        },
+        "ru": {
+          "name": "Пекинская утка",
+          "description": "Пекинская утка целиком, подготовлена для духовки — корочка гарантирована.",
+          "unit_label": "2.3 кг"
+        },
+        "en": {
+          "name": "Peking Duck",
+          "description": "Whole Peking duck, prepared for the oven — crisp skin guaranteed.",
+          "unit_label": "2.3 kg"
+        }
+      }
+    },
+    {
+      "id": "duck-fillet",
+      "category_id": "poultry",
+      "price_minor": 2400,
+      "unit_kind": "pack",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 240,
+      "translations": {
+        "az": {
+          "name": "Ördək filesi",
+          "description": "Dərili ördək döş filesi, vakuum qablaşdırmada.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Филе утиной грудки",
+          "description": "Утиная грудка магре на коже, в вакууме, по две штуки.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Duck Breast Fillet",
+          "description": "Skin-on magret duck breast, vacuum-packed in pairs.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "duck-leg",
+      "category_id": "poultry",
+      "price_minor": 1900,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 250,
+      "translations": {
+        "az": {
+          "name": "Ördək budu",
+          "description": "Konfi və ya yavaş bişirmə üçün ördək budu.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Утиные ножки",
+          "description": "Утиные ножки для конфи или медленного запекания. На развес.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Duck Legs",
+          "description": "Duck legs for confit or slow roasting. Sold by the kilo.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "camembert",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 1600,
+      "unit_kind": "g",
+      "unit_qty": 125,
+      "is_popular": false,
+      "sort": 260,
+      "translations": {
+        "az": {
+          "name": "Kamamber pendiri",
+          "description": "Kamaber pendiri 125 qr. Almaniya istehsalı",
+          "unit_label": "125 gr"
+        },
+        "ru": {
+          "name": "Камамбер",
+          "description": "Сыр камамбер, 125 г. Произведено в Германии.",
+          "unit_label": "125 г"
+        },
+        "en": {
+          "name": "Camembert",
+          "description": "Camembert cheese, 125g. Made in Germany.",
+          "unit_label": "125 gr"
+        }
+      }
+    },
+    {
+      "id": "parmigiano-reggiano",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 2700,
+      "unit_kind": "g",
+      "unit_qty": 230,
+      "is_popular": true,
+      "sort": 270,
+      "translations": {
+        "az": {
+          "name": "Parmezan pendiri",
+          "description": "Zanetti firması. İtaliya istehsalı.",
+          "unit_label": "250 gr"
+        },
+        "ru": {
+          "name": "Пармиджано Реджано",
+          "description": "Компания Zanetti. Сделано в Италии.",
+          "unit_label": "250 г"
+        },
+        "en": {
+          "name": "Parmigiano Reggiano",
+          "description": "Zanetti company. Made in Italy.",
+          "unit_label": "250 gr"
+        }
+      }
+    },
+    {
+      "id": "baby-truffle",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4500,
+      "unit_kind": "g",
+      "unit_qty": 280,
+      "is_popular": false,
+      "sort": 280,
+      "translations": {
+        "az": {
+          "name": "Qara trufel pendir",
+          "description": "Henry Willig Baby Black Truffle pendiri.  Hollandi isehsalı",
+          "unit_label": "320 gr"
+        },
+        "ru": {
+          "name": "Сыр с Черным Трюфелем",
+          "description": "Henry Willig сыр с чёрным трюфелем. Произведено в Голландии.",
+          "unit_label": "280 г"
+        },
+        "en": {
+          "name": "Black Truffle Baby Cheese",
+          "description": "Henry Willig Baby Black Truffle Cheese. Made in Nederland.",
+          "unit_label": "320 gr"
+        }
+      }
+    },
+    {
+      "id": "baby-green-pesto",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4300,
+      "unit_kind": "g",
+      "unit_qty": 280,
+      "is_popular": false,
+      "sort": 290,
+      "translations": {
+        "az": {
+          "name": "Yaşıl pesto pendiri",
+          "description": "Reyhan pestosu ilə hazırlanmış pendir — parlaq yaşıl rəngli.",
+          "unit_label": "320 gr"
+        },
+        "ru": {
+          "name": "Гауда с зелёным песто",
+          "description": "Молодая гауда с песто из базилика — ярко-зелёная, травяная.",
+          "unit_label": "280 г"
+        },
+        "en": {
+          "name": "Green Pesto Gouda",
+          "description": "Baby gouda blended with basil pesto — bright green, herbaceous.",
+          "unit_label": "280 gr"
+        }
+      }
+    },
+    {
+      "id": "butter",
+      "category_id": "cheese",
+      "price_minor": 2500,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 300,
+      "translations": {
+        "az": {
+          "name": "Kərə yağı",
+          "description": "Təbii kərə yağı, kiloqramla kəsilir.\nSifarış 1 gün əvvəl qəbul olunur\nKonservantsız təbii süddən hazırlanır",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Сливочное масло",
+          "description": "Натуральное сливочное масло, продается на развес.\nЗаказы принимаются за день.\nИзготовлено из натурального молока, без консервантов.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Butter",
+          "description": "Natural butter, sold by the kilogram.\nOrders accepted one day in advance.\nMade from natural milk without preservatives.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "burrata-truffle",
+      "category_id": "cheese",
+      "price_minor": 1500,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": true,
+      "sort": 310,
+      "translations": {
+        "az": {
+          "name": "Buratta Truffle Pendiri",
+          "description": "Buratta truffle pendiri 200 qr - 15 azn\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Буррата с трюфелем",
+          "description": "Сыр буррата с трюфелем.\n* Заказы необходимо оформлять за день, так как сыр производится рано утром.\n* Срок годности: 5–7 дней.\n* Изготовлено из натурального молока без консервантов.",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Truffle Burrata",
+          "description": "Truffle Burrata cheese \n* Orders must be placed one day in advance, as the cheese is produced early in the morning.\n* Shelf life: 5–7 days.\n* Made from natural milk without preservatives.",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "halloumi",
+      "category_id": "cheese",
+      "price_minor": 1000,
+      "unit_kind": "g",
+      "unit_qty": 250,
+      "is_popular": false,
+      "sort": 320,
+      "translations": {
+        "az": {
+          "name": "Hellim pendiri",
+          "description": "Hellim pediri \n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "250 gr"
+        },
+        "ru": {
+          "name": "Халуми",
+          "description": "Сыр халуми \n* Заказы необходимо оформлять за день, так как сыр производится рано утром.\n* Срок хранения: 5–7 дней.\n* Изготовлен из натурального молока без консервантов.",
+          "unit_label": "250 г"
+        },
+        "en": {
+          "name": "Halloumi cheese",
+          "description": "Grilling cheese that holds its shape in the pan. Squeaky and salty.",
+          "unit_label": "250 gr"
+        }
+      }
+    },
+    {
+      "id": "organic-feta",
+      "category_id": "cheese",
+      "price_minor": 900,
+      "unit_kind": "g",
+      "unit_qty": 250,
+      "is_popular": false,
+      "sort": 330,
+      "translations": {
+        "az": {
+          "name": "Feta Pendiri",
+          "description": "Feta pendiri \n\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "250 gr"
+        },
+        "ru": {
+          "name": "Сыр Фета",
+          "description": "Сыр фета.\n\n* Заказы необходимо оформлять за день, так как сыр производится рано утром.\n* Изготовлен из натурального молока без консервантов.",
+          "unit_label": "250 г"
+        },
+        "en": {
+          "name": "Feta cheese",
+          "description": "Feta cheese \n\n* Orders must be placed one day in advance, as the cheese is produced early in the morning.\n* Made from natural milk without preservatives.",
+          "unit_label": "250 gr"
+        }
+      }
+    },
+    {
+      "id": "frozen-croissant",
+      "category_id": "pantry",
+      "price_minor": 2500,
+      "unit_kind": "pack",
+      "unit_qty": 10,
+      "is_popular": true,
+      "sort": 340,
+      "translations": {
+        "az": {
+          "name": "Dondurulmuş kruassan",
+          "description": "Dondurulmuş Kroasanlar\nMin sifariş 10 əd - 25 azn\nYerli istehsal\nSifariş 1 gün əvvəl qəbul olunur",
+          "unit_label": "min. 10 əd"
+        },
+        "ru": {
+          "name": "Круассаны замороженные",
+          "description": "Замороженные круассаны\nМинимальный заказ: 10 штук — 25 AZN\nМестное производство\nЗаказы принимаются за 1 день",
+          "unit_label": "от 10 шт"
+        },
+        "en": {
+          "name": "Frozen Croissants",
+          "description": "Frozen Croissants\nMinimum order: 10 pieces – 25 AZN\nLocally produced\nOrders accepted 1 day in advance",
+          "unit_label": "min. 10 pcs"
+        }
+      }
+    },
+    {
+      "id": "frozen-bagels",
+      "category_id": "pantry",
+      "price_minor": 2500,
+      "unit_kind": "pack",
+      "unit_qty": 10,
+      "is_popular": false,
+      "sort": 350,
+      "translations": {
+        "az": {
+          "name": "Dondurulmuş beygelslər",
+          "description": "Dondurulmuş beygel\nMin sifariş 10 əd - 25 azn\nYerli istehsal\nSifariş 1 gün əvvəl qəbul olunur",
+          "unit_label": "min. 10 əd"
+        },
+        "ru": {
+          "name": "Бейглы замороженные",
+          "description": "Замороженные бейглы\nМинимальный заказ: 10 штук — 25 AZN\nМестное производство\nЗаказы принимаются за 1 день",
+          "unit_label": "от 10 шт"
+        },
+        "en": {
+          "name": "Frozen Bagels",
+          "description": "Frozen bagels\nMinimum order: 10 pieces – 25 AZN\nLocally produced\nOrders accepted 1 day in advance",
+          "unit_label": "min. 10 pcs"
+        }
+      }
+    },
+    {
+      "id": "tortilla-lavash",
+      "category_id": "pantry",
+      "price_minor": 1300,
+      "unit_kind": "kg",
+      "unit_qty": 1.5,
+      "is_popular": false,
+      "sort": 360,
+      "translations": {
+        "az": {
+          "name": "Tortilla lavaş",
+          "description": "0.93 kq-lıq paketdə yumşaq buğda lavaşı.",
+          "unit_label": "0.93 kg"
+        },
+        "ru": {
+          "name": "Тортилья лаваш",
+          "description": "Мягкие пшеничные тортильи в упаковке 0.93 кг. Для роллов и шаурмы.",
+          "unit_label": "0.93 кг"
+        },
+        "en": {
+          "name": "Tortilla Lavash",
+          "description": "Soft wheat tortillas in a 0.93 kg catering pack. For wraps and shawarma.",
+          "unit_label": "0.93 kg"
+        }
+      }
+    },
+    {
+      "id": "kitkat-strawberry",
+      "category_id": "pantry",
+      "price_minor": 1300,
+      "unit_kind": "pack",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 370,
+      "translations": {
+        "az": {
+          "name": "KitKat çiyələk",
+          "description": "Yapon çiyələkli KitKat — ayrı-ayrı bükülmüş.\nBağlamada 10 ədəd balaca kit katlar",
+          "unit_label": "1 bağlama"
+        },
+        "ru": {
+          "name": "KitKat клубника",
+          "description": "Японский клубничный KitKat — розовый, фруктовый, в индивидуальной упаковке.\nВ упаковке 10 мини-батончиков KitKat.",
+          "unit_label": "1 упаковка"
+        },
+        "en": {
+          "name": "KitKat Strawberry",
+          "description": "Japanese strawberry KitKat — pink, fruity, individually wrapped.\nThe package contains 10 mini KitKats.",
+          "unit_label": "1 pack"
+        }
+      }
+    },
+    {
+      "id": "smoked-mackerel",
+      "category_id": "smoked",
+      "price_minor": 1000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 380,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş skumbriya",
+          "description": "Bütöv isti hisə verilmiş skumbriya, yağlı və dadlı.",
+          "unit_label": "1 ədəd"
+        },
+        "ru": {
+          "name": "Скумбрия копчёная",
+          "description": "Скумбрия горячего копчения целиком — жирная и насыщенная.",
+          "unit_label": "1 шт"
+        },
+        "en": {
+          "name": "Smoked Mackerel",
+          "description": "Whole hot-smoked mackerel, oily and full-flavoured.",
+          "unit_label": "1 piece"
+        }
+      }
+    },
+    {
+      "id": "escolar",
+      "category_id": "smoked",
+      "price_minor": 7000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 390,
+      "translations": {
+        "az": {
+          "name": "Hise verilmiş Eskolar (Maslyanoy)",
+          "description": "Yağlı ağ balıq, hisə verilmiş və dilimlənmiş halda.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Копченный Эсколар",
+          "description": "Маслянистая белая рыба, копчёная и нарезанная в готовый лоток.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Smoked Escolar",
+          "description": "Buttery white fish, smoked and sliced into a ready tray.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "hise-verilmis-qizil-baliq-flagman-smoked-salmon",
+      "category_id": "smoked",
+      "price_minor": 6500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 400,
+      "translations": {
+        "az": {
+          "name": "Hise verilmiş Qızıl balıq Flagman (Smoked Salmon)",
+          "description": "Hise verilmiş Norveç qızıl balıq \nFlagman brendi\nStandart 1 kg liq bağlamada\nDondurulmuş və nazik dilimlənmiş.\nUkraina İstehsalı",
+          "unit_label": "1 ədəd"
+        },
+        "ru": {
+          "name": "Копченный Салмон Flagman",
+          "description": "Норвежский лосось холодного копчения\nТорговая марка Flagman\nСтандартная упаковка 1 кг\nЗамороженный, тонкая нарезка.\nСделано в Украине",
+          "unit_label": "1 шт"
+        },
+        "en": {
+          "name": "Smoked salmon Flagman",
+          "description": "Smoked Norwegian salmon\nFlagman brand\nStandard 1 kg package\nFrozen and thinly sliced.",
+          "unit_label": "1 piece"
+        }
+      }
+    },
+    {
+      "id": "salmon-trout-fillet",
+      "category_id": "seafood",
+      "price_minor": 4500,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 410,
+      "translations": {
+        "az": {
+          "name": "Dondurulmuş Salmon Filesi",
+          "description": "Dondurulmuş Norveç qızılı balıq filesi\n2-2.5 kg olur.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Замороженное Филе Лосося",
+          "description": "Замороженное филе норвежского морского лосося\nВес — 2–2,5 кг.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Frozen Salmon Fillet",
+          "description": "Frozen Norwegian Salmon fillet\nThey weigh 2–2.5 kg.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "sudak",
+      "category_id": "fresh",
+      "price_minor": 1900,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 420,
+      "translations": {
+        "az": {
+          "name": "Sudak",
+          "description": "Ağ ətli, az yağlı çay balığı. Qızartma üçün əladır.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Судак",
+          "description": "Постная речная рыба с чистым белым мясом. Лучше всего на сковороде.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Pike-Perch",
+          "description": "Lean freshwater fish with clean white flesh. Best pan-fried.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "black-caviar",
+      "category_id": "seafood",
+      "price_minor": 15000,
+      "unit_kind": "g",
+      "unit_qty": 100,
+      "is_popular": true,
+      "sort": 430,
+      "translations": {
+        "az": {
+          "name": "Qara ikra",
+          "description": "Premium nərə balığı qara ikrası, az duzlu — şüşə qabda soyuq verilir.",
+          "unit_label": "100 gr"
+        },
+        "ru": {
+          "name": "Чёрная икра",
+          "description": "Премиальная чёрная икра осетровых, слабого посола — подаётся охлаждённой в стеклянной банке.",
+          "unit_label": "100 г"
+        },
+        "en": {
+          "name": "Black Caviar",
+          "description": "Premium sturgeon black caviar, lightly salted — served chilled in a glass jar.",
+          "unit_label": "100 gr"
+        }
+      }
+    },
+    {
+      "id": "crab-sticks",
+      "category_id": "seafood",
+      "price_minor": 1100,
+      "unit_kind": "pack",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 440,
+      "translations": {
+        "az": {
+          "name": "Krab çubuqları",
+          "description": "Salat və rulet üçün surimi çubuqları — hazır məhsul.",
+          "unit_label": "1 paket"
+        },
+        "ru": {
+          "name": "Крабовые палочки",
+          "description": "Сурими для салатов и роллов — охлаждённые, готовы к использованию.",
+          "unit_label": "1 упак"
+        },
+        "en": {
+          "name": "Crab Sticks",
+          "description": "Surimi sticks for salads and rolls — chilled, ready to use.",
+          "unit_label": "1 pack"
+        }
+      }
+    },
+    {
+      "id": "anchovy-fillet",
+      "category_id": "seafood",
+      "price_minor": 500,
+      "unit_kind": "pack",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 450,
+      "translations": {
+        "az": {
+          "name": "Ançous filesi",
+          "description": "Yağda marinadlanmış ançous filesi — duzlu, kəskin dadlı.",
+          "unit_label": "1 paket"
+        },
+        "ru": {
+          "name": "Филе анчоуса",
+          "description": "Маринованное филе анчоуса в масле — солёное, яркое, для антипасти.",
+          "unit_label": "1 упак"
+        },
+        "en": {
+          "name": "Anchovy Fillets",
+          "description": "Marinated anchovy fillets in oil — salty, sharp, for antipasti.",
+          "unit_label": "1 pack"
+        }
+      }
+    },
+    {
+      "id": "peeled-shrimp",
+      "category_id": "seafood",
+      "price_minor": 3500,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 460,
+      "translations": {
+        "az": {
+          "name": "Təmizlənmiş krevetlər",
+          "description": "Dondurulmuş vanamey krevet, başsız, soyulmuş, quyruqlu, çiy\n16/20",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Креветки очищенные",
+          "description": "Креветки ваннамей замороженные, без головы, очищенные, с хвостиком, сырые\n16/20",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Peeled Shrimp",
+          "description": "Frozen Vannamei shrimp, headless, peeled, tail-on, raw\n16/20",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "korolevskiy-shrimp",
+      "category_id": "seafood",
+      "price_minor": 2900,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 470,
+      "translations": {
+        "az": {
+          "name": "Korolevskiy krevetlər",
+          "description": "Qabıqlı çiy korolevskiy krevet — sərfəli seçim.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Королевские креветки в панцире",
+          "description": "Сырые королевские креветки в панцире, на развес. Лучшая цена в каталоге.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "King Shrimp, Shell-On",
+          "description": "Raw shell-on king shrimp, sold by the kilo. Best value on the board.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "mozzarella",
+      "category_id": "cheese",
+      "price_minor": 1000,
+      "unit_kind": "g",
+      "unit_qty": 125,
+      "is_popular": false,
+      "sort": 480,
+      "translations": {
+        "az": {
+          "name": "Mozzarella pendiri",
+          "description": "Mozzarella pendiri\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "200 qr"
+        },
+        "ru": {
+          "name": "Моцарелла",
+          "description": "Сыр моцарелла\n* Заказы принимаются за день до доставки, так как сыр производится рано утром\n* Срок годности: 5–7 дней\n* Изготовлен из натурального молока без консервантов",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Mozzarella",
+          "description": "Mozzarella cheese\n* Orders are accepted one day in advance, as the cheese is produced early in the morning\n* Shelf life: 5–7 days\n* Made from natural milk without preservatives\n* Изготовлен из натурального молока без консервантов",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "burrata-plain",
+      "category_id": "cheese",
+      "price_minor": 1100,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 490,
+      "translations": {
+        "az": {
+          "name": "Burrata pendiri",
+          "description": "Buratta pendiri\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Буррата",
+          "description": "Сыр буррата\n* Заказы принимаются за день до доставки, так как сыр производится рано утром\n* Срок годности: 5–7 дней\n* Изготовлен из натурального молока без консервантов",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Burrata cheese",
+          "description": "Burrata cheese\n* Orders are accepted one day in advance, as the cheese is produced early in the morning\n* Shelf life: 5–7 days\n* Made from natural milk without preservatives",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "labne",
+      "category_id": "cheese",
+      "price_minor": 1200,
+      "unit_kind": "g",
+      "unit_qty": 250,
+      "is_popular": false,
+      "sort": 500,
+      "translations": {
+        "az": {
+          "name": "Strataçella pendiri",
+          "description": "Strataçella pendiri\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Страчателла сыр",
+          "description": "Сыр Страчателла\n* Заказы принимаются за день до доставки, так как сыр производится рано утром\n* Срок годности: 5–7 дней\n* Изготовлен из натурального молока без консервантов.",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Stracciatella cheese",
+          "description": "Stracciatella cheese\n* Orders are accepted one day in advance, as the cheese is produced early in the morning\n* Shelf life: 5–7 days\n* Made from natural milk without preservatives",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "goat-cheese",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4500,
+      "unit_kind": "g",
+      "unit_qty": 280,
+      "is_popular": false,
+      "sort": 510,
+      "translations": {
+        "az": {
+          "name": "Keçi pendiri",
+          "description": "Henry Willig Baby Goat Young pendiri.  Hollandi isehsalı",
+          "unit_label": "320 gr"
+        },
+        "ru": {
+          "name": "Козий сыр",
+          "description": "Henry Willig Baby Goat Young сыр. Произведено в Голландии",
+          "unit_label": "320 г"
+        },
+        "en": {
+          "name": "Goat Young Cheese",
+          "description": "Henry Willig Baby Goat Young Cheese. Made in Nederland.",
+          "unit_label": "320 gr"
+        }
+      }
+    },
+    {
+      "id": "chili-gouda",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4200,
+      "unit_kind": "g",
+      "unit_qty": 280,
+      "is_popular": false,
+      "sort": 520,
+      "translations": {
+        "az": {
+          "name": "Qırmızı bibərli pendir",
+          "description": "Henry Willig Baby Red Chili Peppers pendiri. Hollandiya istehsalı.",
+          "unit_label": "320 gr"
+        },
+        "ru": {
+          "name": "Сыр с красным перцем чили",
+          "description": "Henry Willig Baby Red Chili Peppers Сыр. Произведено в Голландии",
+          "unit_label": "320 г"
+        },
+        "en": {
+          "name": "Red Chili Pepper Cheese",
+          "description": "Henry Willig Baby Red Chili Peppers Cheese. Made in Nederland.",
+          "unit_label": "320 gr"
+        }
+      }
+    },
+    {
+      "id": "aged-gouda-333",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4400,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 530,
+      "translations": {
+        "az": {
+          "name": "333 Günlük Gauda pendiri (Veenmeester 333)",
+          "description": "Veenmeester qauda, 333 gün yetişdirilmiş — karamel notlu, sıx, tirozin kristalları.",
+          "unit_label": "300 gr"
+        },
+        "ru": {
+          "name": "333 дней Выдержанная гауда (Veenmeester 333)",
+          "description": "Гауда Veenmeester 333 дня выдержки — карамельные ноты, плотная, с кристаллами тирозина.",
+          "unit_label": "300 г"
+        },
+        "en": {
+          "name": "333 days Aged Gouda (Veenmeester 333)",
+          "description": "Veenmeester Gouda matured 333 days — caramel notes, firm crunch, tyrosine crystals.",
+          "unit_label": "300 gr"
+        }
+      }
+    },
+    {
+      "id": "aged-gouda-444",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4700,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 540,
+      "translations": {
+        "az": {
+          "name": "444 Günlük Gauda pendiri (Veenmeester 444)",
+          "description": "Veenmeester qauda, 444 gün yetişdirilmiş — daha dərin dad, qırmızı şərabla əla.",
+          "unit_label": "300 gr"
+        },
+        "ru": {
+          "name": "444 дней Выдержанная гауда",
+          "description": "Гауда Veenmeester 444 дня выдержки — более глубокий вкус, больше кристаллов, отлична с красным вином.",
+          "unit_label": "300 г"
+        },
+        "en": {
+          "name": "444 days Aged Gouda (Veenmeester 444)",
+          "description": "Veenmeester Gouda matured 444 days — deeper flavour, more crystals, excellent with red wine.",
+          "unit_label": "300 gr"
+        }
+      }
+    },
+    {
+      "id": "aged-gouda-555",
+      "category_id": "avropa-pendirleri",
+      "price_minor": 4900,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 550,
+      "translations": {
+        "az": {
+          "name": "555 Günlük Gauda pendiri (Veenmeester 555)",
+          "description": "Veenmeester qauda, 555 gün yetişdirilmiş — intensiv, qozyemiş, karamel dadlı. Flaqman.",
+          "unit_label": "300 gr"
+        },
+        "ru": {
+          "name": "555 дней Выдержанная гауда",
+          "description": "Гауда Veenmeester 555 дней выдержки — насыщенная, ореховая, почти ириска. Флагман линейки.",
+          "unit_label": "300 г"
+        },
+        "en": {
+          "name": "555 days Aged Gouda (Veenmeester 555)",
+          "description": "Veenmeester Gouda matured 555 days — intense, nutty, almost toffee-like. The flagship.",
+          "unit_label": "300 gr"
+        }
+      }
+    },
+    {
+      "id": "gouda",
+      "category_id": "cheese",
+      "price_minor": 1100,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 560,
+      "translations": {
+        "az": {
+          "name": "Yerli Qauda pendiri",
+          "description": "Yarımbərk Hollandiya pendiri — dilimlənən, əriyən.\nYerli Istehsal\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Местная Гауда",
+          "description": "Полутвердый сыр голландского типа — хорошо режется и плавится.\nМестное производство\n* Заказы принимаются за день до доставки, так как сыр изготавливается рано утром.\n* Изготовлен из натурального молока без консервантов.",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Gouda",
+          "description": "Semi-hard Dutch-style cheese — sliceable and meltable.\nLocally produced\n* Orders are accepted one day in advance, as the cheese is produced early in the morning.\n* Made from natural milk without preservatives.",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "pizza-cheese",
+      "category_id": "cheese",
+      "price_minor": 700,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 570,
+      "translations": {
+        "az": {
+          "name": "Pizza pendiri",
+          "description": "Doğranmış pizza pendiri — istilikdə yaxşı uzanır.\nYerli istehsal\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Сыр для пиццы, тёртый",
+          "description": "Тертый сыр для пиццы — хорошо тянется при нагревании.\nМестное производство\n* Заказы принимаются за день до доставки, так как сыр производится рано утром.\n* Изготовлен из натурального молока без консервантов.",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Pizza Cheese, Grated",
+          "description": "Shredded pizza cheese — stretches well when heated.\nLocally produced\n* Orders are accepted one day in advance, as the cheese is produced early in the morning.\n* Made from natural milk without preservatives.",
+          "unit_label": "200 gr"
+        }
+      }
+    },
+    {
+      "id": "mini-mozzarella-pendiri",
+      "category_id": "cheese",
+      "price_minor": 1000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 580,
+      "translations": {
+        "az": {
+          "name": "Mini Mozzarella pendiri",
+          "description": "Mini Mozzarella pendiri\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "1 ədəd"
+        },
+        "ru": {
+          "name": "Мини Моцарелла",
+          "description": "Сыр мини Моцарелла\n* Заказы принимаются за день до доставки, так как сыр производится рано утром\n* Срок годности: 5–7 дней\n* Изготовлен из натурального молока без консервантов",
+          "unit_label": "1 шт"
+        },
+        "en": {
+          "name": "Mini Mozzarella",
+          "description": "Mini Mozzarella cheese\n* Orders are accepted one day in advance, as the cheese is produced early in the morning\n* Shelf life: 5–7 days\n* Made from natural milk without preservatives",
+          "unit_label": "1 piece"
+        }
+      }
+    },
+    {
+      "id": "suluquni-pendiri",
+      "category_id": "cheese",
+      "price_minor": 1800,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 590,
+      "translations": {
+        "az": {
+          "name": "Suluquni pendiri",
+          "description": "Məhşur Gürcü pendiri Suluquni \nYerli İstehsal\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "500 qr"
+        },
+        "ru": {
+          "name": "Сыр Сулугуни",
+          "description": "Знаменитый грузинский сыр сулугуни\nМестное производство\n* Заказы принимаются за день до получения, так как сыр изготавливается рано утром\n* Изготовлен из натурального молока без консервантов",
+          "unit_label": "500 г"
+        },
+        "en": {
+          "name": "Suluquni cheese",
+          "description": "Famous Georgian Sulguni Cheese\nLocally Produced\n* Orders are accepted one day in advance, as the cheese is produced early in the morning\n* Made from natural milk without preservatives",
+          "unit_label": "500 qr"
+        }
+      }
+    },
+    {
+      "id": "rikotta-pendiri",
+      "category_id": "cheese",
+      "price_minor": 700,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 600,
+      "translations": {
+        "az": {
+          "name": "Rikotta Pendiri",
+          "description": "Yumşaq, kremli teksturaya və zərif dada malik İtalyan pendiri.\n* Yerli istehsal\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Konservantsız təbii süddən hazırlanır",
+          "unit_label": "250 qr"
+        },
+        "ru": {
+          "name": "Сыр Рикотта",
+          "description": "Итальянский сыр с мягкой, сливочной текстурой и нежным вкусом.\n* Местное производство\n* Заказы принимаются за день до доставки, так как сыр изготавливается рано утром\n* Изготовлен из натурального молока без консервантов",
+          "unit_label": "250 г"
+        },
+        "en": {
+          "name": "Ricotta cheese",
+          "description": "An Italian cheese with a soft, creamy texture and a delicate flavor.\n* Locally produced\n* Orders are accepted one day in advance, as the cheese is produced early in the morning\n* Made from natural milk without preservatives",
+          "unit_label": "250 qr"
+        }
+      }
+    },
+    {
+      "id": "frozen-edamame",
+      "category_id": "diger",
+      "price_minor": 900,
+      "unit_kind": "g",
+      "unit_qty": 400,
+      "is_popular": false,
+      "sort": 610,
+      "translations": {
+        "az": {
+          "name": "Dondurulmuş edamame",
+          "description": "Nova duzlu edamame — blanşlanmış, dondurulmuş, dəqiqələr ərzində hazır. Bitki zülalı mənbəyi.",
+          "unit_label": "400 gr"
+        },
+        "ru": {
+          "name": "Эдамаме замороженные",
+          "description": "Солёный эдамаме Nova в стручках — бланшированный, замороженный, готовится за минуты. Источник растительного белка.",
+          "unit_label": "400 г"
+        },
+        "en": {
+          "name": "Frozen Edamame",
+          "description": "Nova salted edamame in the pod — blanched, frozen and ready in minutes. A good source of plant protein.",
+          "unit_label": "400 gr"
+        }
+      }
+    },
+    {
+      "id": "pesto-sauce",
+      "category_id": "souslar",
+      "price_minor": 900,
+      "unit_kind": "g",
+      "unit_qty": 180,
+      "is_popular": false,
+      "sort": 620,
+      "translations": {
+        "az": {
+          "name": "Pesto sous",
+          "description": "Ottima İtalyan pesto sousu — təzə reyhan, sarımsaq və parmezan ilə.\nItaliya istehsalı",
+          "unit_label": "180 gr"
+        },
+        "ru": {
+          "name": "Песто из базилика",
+          "description": "Превосходный итальянский соус песто — со свежим базиликом, чесноком и пармезаном.\nПроизведено в Италии.",
+          "unit_label": "180 г"
+        },
+        "en": {
+          "name": "Pesto al Basilico",
+          "description": "Ottima Italian basil pesto — Prodotto in Italia, made with fresh basil, garlic and Parmesan.",
+          "unit_label": "180 gr"
+        }
+      }
+    },
+    {
+      "id": "sundried-tomatoes",
+      "category_id": "diger",
+      "price_minor": 1100,
+      "unit_kind": "g",
+      "unit_qty": 280,
+      "is_popular": false,
+      "sort": 630,
+      "translations": {
+        "az": {
+          "name": "Qurudulmuş pomidor yağda",
+          "description": "Ottima İtalyan qurudulmuş pomidoru yağda — 280 q süzülmüş, zəngin dadlı.",
+          "unit_label": "280 gr"
+        },
+        "ru": {
+          "name": "Вяленые помидоры в масле",
+          "description": "Вяленые помидоры Ottima в масле — 130 г без масла, интенсивный вкус. Продукт Италии.",
+          "unit_label": "280 г"
+        },
+        "en": {
+          "name": "Sundried Tomatoes in Oil",
+          "description": "Ottima Italian sundried tomatoes in seed oil — 130 g drained weight, intensely flavoured.",
+          "unit_label": "280 gr"
+        }
+      }
+    },
+    {
+      "id": "frozen-asparagus",
+      "category_id": "pantry",
+      "price_minor": 2200,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 640,
+      "translations": {
+        "az": {
+          "name": "Dondurulmuş Qulancar",
+          "description": "Nova üzvi dondurulmuş yaşıl quşqonmaz — IQF, 100% təzə, buxarla və ya tavada hazırlanır.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Спаржа зелёная замороженная",
+          "description": "Органическая замороженная зелёная спаржа Nova — IQF, 100% свежая, готовить прямо из морозилки.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Frozen Green Asparagus",
+          "description": "Nova organic frozen green asparagus — IQF spears, 100% fresh, steam or stir-fry straight from frozen.",
+          "unit_label": "1 kg"
+        }
+      }
+    },
+    {
+      "id": "dimartino-pasta",
+      "category_id": "pantry",
+      "price_minor": 1800,
+      "unit_kind": "g",
+      "unit_qty": 500,
+      "is_popular": false,
+      "sort": 650,
+      "translations": {
+        "az": {
+          "name": "Di Martino × D&G Pasta",
+          "description": "Pastificio G. Di Martino Dolce & Gabbana xüsusi nəşr — Pasta di Gragnano IGP, bürünc kalıpda. Fusilli, Tortiglioni, Spaghetti, Farfalle, Gnocchi Sardi və Linguine növlərində.",
+          "unit_label": "500 gr"
+        },
+        "ru": {
+          "name": "Паста Di Martino × D&G",
+          "description": "Лимитированная серия Pastificio G. Di Martino × Dolce & Gabbana — Pasta di Gragnano IGP, отлита в бронзовой матрице. Фузилли, Тортильони, Спагетти, Фарфалле, Ньокки Сарди и Лингвини.",
+          "unit_label": "500 г"
+        },
+        "en": {
+          "name": "Di Martino × D&G Pasta",
+          "description": "Pastificio G. Di Martino Dolce & Gabbana special edition — Pasta di Gragnano IGP, bronze-die cut. Available in Fusilli, Tortiglioni, Spaghetti, Farfalle, Gnocchi Sardi and Linguine.",
+          "unit_label": "500 gr"
+        }
+      }
+    },
+    {
+      "id": "tuna-loin",
+      "category_id": "seafood",
+      "price_minor": 5000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": true,
+      "sort": 660,
+      "translations": {
+        "az": {
+          "name": "Tunes filesi",
+          "description": "Bütöv tunes filesi, tünd qırmızı, sashimi keyfiyyətli.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Филе тунца, лоин",
+          "description": "Цельный лоин жёлтопёрого тунца, тёмно-красный, качества сашими.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Tuna Loin",
+          "description": "Whole yellowfin loin, deep red and sashimi-grade when fresh.",
+          "unit_label": "1 kg"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "tuna-frozen",
+      "category_id": "seafood",
+      "price_minor": 6800,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 670,
+      "translations": {
+        "az": {
+          "name": "Dondurulmuş tunes",
+          "description": "Vakuumda dondurulmuş tunes porsiyaları.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Тунец, порции",
+          "description": "Порции тунца в вакууме, замороженные прямо в море.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Tuna, Frozen Portions",
+          "description": "Vacuum-packed tuna portions, individually frozen at sea.",
+          "unit_label": "1 kg"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "unagi-frozen",
+      "category_id": "seafood",
+      "price_minor": 7000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 680,
+      "translations": {
+        "az": {
+          "name": "Unaqi — dondurulmuş ilan balığı",
+          "description": "Yapon üsulu qrildə bişmiş ilan balığı, kabayaki sousunda.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Унаги, угорь в глазури",
+          "description": "Угорь на гриле по-японски в соусе кабаяки. Разогреть и подавать.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Unagi, Glazed Eel",
+          "description": "Japanese-style grilled eel in kabayaki glaze. Heat and serve.",
+          "unit_label": "1 kg"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "french-chicken",
+      "category_id": "poultry",
+      "price_minor": 3000,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 690,
+      "translations": {
+        "az": {
+          "name": "Fransız toyuğu",
+          "description": "Fransadan sertifikatlı bütöv toyuq.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Французская курица",
+          "description": "Сертифицированный цыплёнок из Франции, целиком в упаковке.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "French Chicken",
+          "description": "Certified Label Rouge poussin from France, whole in the bag.",
+          "unit_label": "1 kg"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "brie",
+      "category_id": "cheese",
+      "price_minor": 1800,
+      "unit_kind": "g",
+      "unit_qty": 125,
+      "is_popular": false,
+      "sort": 700,
+      "translations": {
+        "az": {
+          "name": "Bri pendiri",
+          "description": "Ağ qabıqlı, yumşaq və kremvari pendir.",
+          "unit_label": "125 gr"
+        },
+        "ru": {
+          "name": "Бри",
+          "description": "Мягкий, сливочный, с белой корочкой. Основа любой сырной тарелки.",
+          "unit_label": "125 г"
+        },
+        "en": {
+          "name": "Brie",
+          "description": "Mild, buttery and creamy under a white rind. A board essential.",
+          "unit_label": "125 gr"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "grana-padano",
+      "category_id": "cheese",
+      "price_minor": 2100,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 710,
+      "translations": {
+        "az": {
+          "name": "Qrana Padano",
+          "description": "Yetişdirilmiş İtalyan pendiri — parmicanodan yumşaqdır.",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Грана Падано",
+          "description": "Выдержанный итальянский сыр для тёрки — мягче и нежнее пармезана.",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Grana Padano",
+          "description": "Aged Italian grating cheese — milder and softer than Parmigiano.",
+          "unit_label": "200 gr"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "kitkat-matcha",
+      "category_id": "pantry",
+      "price_minor": 1300,
+      "unit_kind": "pack",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 720,
+      "translations": {
+        "az": {
+          "name": "KitKat matça",
+          "description": "Yapon mini KitKat, tünd matça dadında.",
+          "unit_label": "1 paket"
+        },
+        "ru": {
+          "name": "KitKat матча",
+          "description": "Японский мини-KitKat с тёмной матчей — горчинка зелёного чая, меньше сахара.",
+          "unit_label": "1 упак"
+        },
+        "en": {
+          "name": "KitKat Matcha",
+          "description": "Japanese mini KitKat in dark matcha — bitter green tea, less sugar.",
+          "unit_label": "1 pack"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "kitkat-matcha-latte",
+      "category_id": "pantry",
+      "price_minor": 900,
+      "unit_kind": "pack",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 730,
+      "translations": {
+        "az": {
+          "name": "KitKat matça latte",
+          "description": "Daha şirin və südlü matça versiyası.",
+          "unit_label": "1 paket"
+        },
+        "ru": {
+          "name": "KitKat матча латте",
+          "description": "Более сладкая и молочная версия матчи из японской линейки.",
+          "unit_label": "1 упак"
+        },
+        "en": {
+          "name": "KitKat Matcha Latte",
+          "description": "Sweeter, milkier matcha edition from the Japanese range.",
+          "unit_label": "1 pack"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "smoked-mackerel-fillet",
+      "category_id": "smoked",
+      "price_minor": 3500,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 740,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş skumbriya filesi",
+          "description": "İsti hisə verilmiş skumbriya filesi — yağlı, dadlı, salataya və ya bilavasitə yeməyə hazır.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Скумбрия копчёная, филе",
+          "description": "Филе скумбрии горячего копчения на коже — жирное, насыщенное, готово к столу или в салаты.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Smoked Mackerel Fillets",
+          "description": "Hot-smoked mackerel fillets, skin-on — rich, oily, ready to eat or flake into salads.",
+          "unit_label": "1 kg"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "smoked-herring",
+      "category_id": "smoked",
+      "price_minor": 800,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 750,
+      "translations": {
+        "az": {
+          "name": "Hisə verilmiş siyənək",
+          "description": "Bütöv isti hisə verilmiş siyənək — qızılı dərili, zərif ətli.",
+          "unit_label": "1 ədəd"
+        },
+        "ru": {
+          "name": "Сельдь копчёная",
+          "description": "Сельдь горячего копчения целиком — золотистая кожа, нежная мякоть, классика.",
+          "unit_label": "1 шт"
+        },
+        "en": {
+          "name": "Smoked Herring",
+          "description": "Whole hot-smoked herring — golden skin, tender flesh, a classic Eastern European favourite.",
+          "unit_label": "1 piece"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "vannamei-shrimp",
+      "category_id": "seafood",
+      "price_minor": 3200,
+      "unit_kind": "kg",
+      "unit_qty": 1,
+      "is_popular": false,
+      "sort": 760,
+      "translations": {
+        "az": {
+          "name": "Vannamei krevetlər, soyulmuş",
+          "description": "Dondurulmuş vannamei krevet 16/20, soyulmuş — Meduza, 30% sululuq.",
+          "unit_label": "1 kg"
+        },
+        "ru": {
+          "name": "Креветки ваннамей очищенные",
+          "description": "Замороженные креветки ваннамей 16/20, очищенные — Meduza, 30% глазури.",
+          "unit_label": "1 кг"
+        },
+        "en": {
+          "name": "Vannamei Shrimp, Peeled",
+          "description": "Frozen vannamei shrimp 16/20, peeled and deveined — Meduza brand, 30% glaze.",
+          "unit_label": "1 kg"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "gran-guardia",
+      "category_id": "cheese",
+      "price_minor": 2200,
+      "unit_kind": "g",
+      "unit_qty": 200,
+      "is_popular": false,
+      "sort": 770,
+      "translations": {
+        "az": {
+          "name": "Gran Quardia",
+          "description": "Ghidetti İtalyan bərk pendiri, Grana üslubunda yetişdirilmiş — qozyemiş dadlı, rendə üçün ideal.",
+          "unit_label": "200 gr"
+        },
+        "ru": {
+          "name": "Гран Гуардиа",
+          "description": "Итальянский твёрдый сыр Ghidetti в стиле Грана — ореховый, зернистый, идеален для тёрки.",
+          "unit_label": "200 г"
+        },
+        "en": {
+          "name": "Gran Guardia",
+          "description": "Ghidetti Italian hard cheese, aged in the style of Grana — nutty, granular, ideal for grating.",
+          "unit_label": "200 gr"
+        }
+      },
+      "is_active": false
+    },
+    {
+      "id": "dimartino-classic",
+      "category_id": "pantry",
+      "price_minor": 0,
+      "unit_kind": "g",
+      "unit_qty": 500,
+      "is_popular": false,
+      "is_active": false,
+      "sort": 780,
+      "_note": "Added at the shop's request, price to follow — see shared/README.md on is_active. Vermicelli and Tagliatelle photos are in; the boxes carry no D&G branding, so this is the plain Di Martino range, a separate listing from dimartino-pasta.",
+      "translations": {
+        "az": {
+          "name": "Di Martino Pasta (klassik)",
+          "description": "Pastificio G. Di Martino — ənənəvi İtalyan pastası, bürünc kalıpda çəkilmiş. Vermicelli və Tagliatelle növlərində.",
+          "unit_label": "500 gr"
+        },
+        "ru": {
+          "name": "Паста Di Martino (классика)",
+          "description": "Pastificio G. Di Martino — традиционная итальянская паста, отлита в бронзовой матрице. Вермишель и Тальятелле.",
+          "unit_label": "500 г"
+        },
+        "en": {
+          "name": "Di Martino Pasta (classic)",
+          "description": "Pastificio G. Di Martino — traditional Italian pasta, bronze-die cut. Available in Vermicelli and Tagliatelle.",
+          "unit_label": "500 gr"
+        }
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "id": "breakfast",
+      "discount_percent": 18,
+      "sort": 10,
+      "items": [
+        {
+          "product_id": "mini-mozzarella-pendiri",
+          "qty": 1
+        },
+        {
+          "product_id": "mozzarella",
+          "qty": 1
+        },
+        {
+          "product_id": "burrata-plain",
+          "qty": 1
+        },
+        {
+          "product_id": "labne",
+          "qty": 1
+        }
+      ],
+      "translations": {
+        "az": {
+          "name": "Pendir Set",
+          "description": "Pendir seti\n• Mozarella 200 qr\n• Mozarella mini balls 200 qr \n• Stratachella 150 qr\n• Buratta 200 qr\n\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır"
+        },
+        "ru": {
+          "name": "Сырный сет",
+          "description": "Сырный сет\n• Моцарелла (200 г)\n• Мини-шарики моцареллы (200 г)\n• Страчателла (150 г)\n• Буррата (200 г)\n\n* Заказы необходимо оформлять за день до получения, так как сыр производится рано утром.\n* Срок годности: 5–7 дней.\n* Изготовлено из натурального молока без консервантов."
+        },
+        "en": {
+          "name": "Cheese Set",
+          "description": "Cheese Set\n• Mozzarella 200g\n• Mini mozzarella balls 200g\n• Stracciatella 150g\n• Burrata 200g\n\n* Orders must be placed one day in advance, as the cheeses are produced early in the morning.\n* Shelf life: 5–7 days.\n* Made from natural milk without preservatives."
+        }
+      }
+    },
+    {
+      "id": "cheeseboard",
+      "discount_percent": 12,
+      "sort": 20,
+      "items": [
+        {
+          "product_id": "burrata-plain",
+          "qty": 1
+        },
+        {
+          "product_id": "mozzarella",
+          "qty": 1
+        },
+        {
+          "product_id": "pesto-sauce",
+          "qty": 1
+        }
+      ],
+      "translations": {
+        "az": {
+          "name": "Pendir lövhəsi",
+          "description": "Dadlı set \n• Mozarella 200 qr\n• Buratta 200 qr\n• Sundried Tomato 280 qr\n• Pesto sauce 180 qr\n\n* Sifarış 1 gün əvvəl qəbul olunur, çünki pendirlər səhər tezdən istehsal olunur\n* Saxlama müddəti 5-7 gün\n* Konservantsız təbii süddən hazırlanır"
+        },
+        "ru": {
+          "name": "Вкусный Сет",
+          "description": "Вкусный Сет \n• Моцарелла (200 г)\n• Буррата (200 г)\n• Вяленые томаты (280 г)\n• Соус песто (180 г)\n\n* Заказ необходимо оформлять за день, так как сыр производится рано утром.\n* Срок годности: 5–7 дней.\n* Изготовлено из натурального молока без консервантов."
+        },
+        "en": {
+          "name": "Delicious Set",
+          "description": "Delicious Set \n• Mozzarella (200 g)\n• Burrata (200 g)\n• Sun-dried tomatoes (280 g)\n• Pesto sauce (180 g)\n\n* Orders must be placed one day in advance, as the cheeses are produced early in the morning.\n* Shelf life: 5–7 days.\n* Made from natural milk without preservatives."
+        }
+      }
+    },
+    {
+      "id": "seafood",
+      "discount_percent": 12,
+      "sort": 30,
+      "items": [
+        {
+          "product_id": "black-tiger-shrimp",
+          "qty": 1
+        },
+        {
+          "product_id": "kalmar",
+          "qty": 1
+        },
+        {
+          "product_id": "black-mussels",
+          "qty": 1
+        },
+        {
+          "product_id": "seafood-mix",
+          "qty": 1
+        }
+      ],
+      "translations": {
+        "az": {
+          "name": "Dəniz axşamı",
+          "description": "Krevet, kalmar halqaları, midyə və marinadlanmış qarışıq — dörd nəfərlik şam."
+        },
+        "ru": {
+          "name": "Морской ужин",
+          "description": "Креветки, кольца кальмара, мидии и маринованный микс — ужин на четверых."
+        },
+        "en": {
+          "name": "Seafood evening",
+          "description": "Prawns, squid rings, mussels and a marinated mix — dinner for four."
+        }
+      }
+    }
+  ],
+  "_sort": "Products are served ordered by sort alone, across every category, so the numbers here must increase down the whole list — not restart per category, or a pantry item lands among the smoked fish."
+}
