@@ -943,5 +943,37 @@ export const fallbackCatalogue: ApiCatalogue = {
         "en": null
       }
     }
+  ],
+  "zones": [
+    {
+      "id": "baki",
+      "name": {
+        "az": "Bakı şəhəri",
+        "ru": "Город Баку",
+        "en": "Baku city"
+      },
+      "fee_minor": 0,
+      "min_order_minor": 0
+    },
+    {
+      "id": "abseron",
+      "name": {
+        "az": "Abşeron",
+        "ru": "Апшерон",
+        "en": "Absheron"
+      },
+      "fee_minor": 0,
+      "min_order_minor": 0
+    },
+    {
+      "id": "regionlar",
+      "name": {
+        "az": "Regionlar",
+        "ru": "Регионы",
+        "en": "Regions"
+      },
+      "fee_minor": 0,
+      "min_order_minor": 0
+    }
   ]
 };

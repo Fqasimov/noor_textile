@@ -29,4 +29,6 @@ export type ApiProduct = {
   color?: Translated;
 };
 
-export type ApiCatalogue = { categories: ApiCategory[]; products: ApiProduct[]; unavailable?: ApiProduct[] };
+export type ApiZone = { id: string; name: Translated; fee_minor: number; min_order_minor: number };
+
+export type ApiCatalogue = { categories: ApiCategory[]; products: ApiProduct[]; unavailable?: ApiProduct[]; zones?: ApiZone[] };

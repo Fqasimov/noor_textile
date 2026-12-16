@@ -32,6 +32,7 @@ export function validate () {
 /** The catalogue in the same shape /api/catalogue serves, so a client has one reader for both. */
 export function catalogueAsApi () {
   const cat = read('catalogue.json')
+  const delivery = read('delivery.json')
   const tmap = (p, key) => Object.fromEntries(['az', 'ru', 'en'].map((l) => [l, p.translations[l]?.[key] ?? null]))
   return {
     categories: cat.categories.map((c) => ({ id: c.id, slug: c.id, name: c.names })),
@@ -56,6 +57,7 @@ export function catalogueAsApi () {
       unit_label: tmap(p, 'unit_label'),
       color: tmap(p, 'color'),
     })),
+    zones: delivery.zones.map((z) => ({ id: z.id, name: { az: z.az, ru: z.ru, en: z.en }, fee_minor: Math.round(z.fee[0] * 100), min_order_minor: 0 })),
   }
 }
 

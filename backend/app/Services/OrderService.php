@@ -414,7 +414,7 @@ class OrderService
         $alphabet = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
 
         for ($try = 0; $try < 10; $try++) {
-            $code = 'FR-';
+            $code = 'NT-';
             for ($i = 0; $i < 6; $i++) {
                 $code .= $alphabet[random_int(0, strlen($alphabet) - 1)];
             }

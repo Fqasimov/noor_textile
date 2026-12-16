@@ -38,6 +38,9 @@ export const cartCount = computed(() => cartLines.value.reduce((n, l) => n + l.q
 export const cartTotal = computed(() => cartLines.value.reduce((n, l) => n + (l.product.price ?? 0) * l.qty, 0));
 
 export function addToCart(slug: string, qty = 1) {
+  // Only what can actually be ordered: priced and in stock.
+  const product = getProduct(slug);
+  if (!product || product.price === null || !product.inStock) return;
   const hit = state.lines.find((l) => l.slug === slug);
   if (hit) hit.qty += qty;
   else state.lines.push({ slug, qty });
@@ -50,4 +53,8 @@ export function setQty(slug: string, qty: number) {
     const hit = state.lines.find((l) => l.slug === slug);
     if (hit) hit.qty = qty;
   }
+}
+
+export function clearCart() {
+  state.lines = [];
 }

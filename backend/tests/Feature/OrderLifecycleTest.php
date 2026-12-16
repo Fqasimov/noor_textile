@@ -132,7 +132,7 @@ class OrderLifecycleTest extends TestCase
         for ($i = 0; $i < 5; $i++) {
             [$user, $order] = $this->placeOrder();
             $codes[] = $order->code;
-            $this->assertMatchesRegularExpression('/^FR-[23456789ABCDEFGHJKLMNPQRSTUVWXYZ]{6}$/', $order->code);
+            $this->assertMatchesRegularExpression('/^NT-[23456789ABCDEFGHJKLMNPQRSTUVWXYZ]{6}$/', $order->code);
         }
 
         $this->assertSame(count($codes), count(array_unique($codes)));

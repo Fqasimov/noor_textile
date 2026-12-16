@@ -109,7 +109,18 @@ const fit = (i: number) => (product.value.cutout && i === 0 ? "object-contain p-
             </div>
           </dl>
 
-          <a v-if="onRequest" :href="ask" target="_blank" rel="noopener noreferrer" class="btn btn-ink mt-10 w-full">
+          <div v-if="!product.inStock" class="mt-10">
+            <p class="text-ink-soft">Bu məhsul hazırda stokda yoxdur.</p>
+            <a
+              :href="whatsappLink(`Salam! «${product.name}» stoka gələndə mənə xəbər verin.`)"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-line mt-4 w-full"
+            >
+              Gələndə xəbər verin
+            </a>
+          </div>
+          <a v-else-if="onRequest" :href="ask" target="_blank" rel="noopener noreferrer" class="btn btn-ink mt-10 w-full">
             Qiyməti WhatsApp-da soruşun
           </a>
           <template v-else>

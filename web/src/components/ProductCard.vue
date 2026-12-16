@@ -50,8 +50,14 @@ function quickAdd() {
     </RouterLink>
 
     <!-- One clear action per card, always visible (touch has no hover). -->
+    <span
+      v-if="!product.inStock"
+      class="absolute bottom-0 right-0 flex h-11 items-center px-3 text-[0.72rem] text-silver-ink shadow-[inset_0_0_0_1px_var(--color-line)]"
+    >
+      Stokda yoxdur
+    </span>
     <a
-      v-if="onRequest"
+      v-else-if="onRequest"
       :href="whatsappLink(`Salam! «${product.name}» haqqında məlumat almaq istəyirəm.`)"
       target="_blank"
       rel="noopener noreferrer"

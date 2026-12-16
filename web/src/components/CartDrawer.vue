@@ -1,37 +1,79 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { RouterLink } from "vue-router";
-import { Minus, Plus, X } from "lucide-vue-next";
-import { cartCount, cartLines, cartOpen, cartTotal, setQty } from "@/composables/cart";
-import { formatPrice } from "@/data/products";
+import { Check, Minus, Plus, X } from "lucide-vue-next";
+import { cartCount, cartLines, cartOpen, cartTotal, clearCart, setQty } from "@/composables/cart";
+import { formatPrice, zones } from "@/data/products";
 import { site, whatsappLink } from "@/data/site";
 import { goToSection } from "@/router";
+import { OrderError, ordersOnline, placeOrder, type PlacedOrder } from "@/composables/order";
 
 const name = ref("");
 const phone = ref("");
+const zoneId = ref(zones[0]?.id ?? "");
 const address = ref("");
+const note = ref("");
 
+const busy = ref(false);
+const error = ref("");
+const fieldErrors = ref<Record<string, string>>({});
+const placed = ref<PlacedOrder | null>(null);
+
+const zone = computed(() => zones.find((z) => z.id === zoneId.value));
 const hasOnRequest = computed(() => cartLines.value.some((l) => l.product.price === null));
+const online = ordersOnline();
 
+/* The same order as a WhatsApp message: the fallback when the site is not connected
+   to the shop's API, and a way to reach the shop after an order is placed. */
 const message = computed(() =>
   [
-    "Salam! Noor Textile saytından sifariş:",
+    placed.value ? `Salam! Saytdan sifariş verdim: ${placed.value.code}` : "Salam! Noor Textile saytından sifariş:",
     "",
     ...cartLines.value.map(
       (l, i) =>
         `${i + 1}. ${l.product.name}${l.product.size ? ` (${l.product.size})` : ""} × ${l.qty}: ${
-          l.product.price === null ? "qiymət sorğu ilə" : `${l.product.price * l.qty} ₼`
+          l.product.price === null ? "qiymət sorğu ilə" : formatPrice(l.product.price * l.qty)
         }`,
     ),
     "",
-    `Cəmi: ${cartTotal.value} ₼${hasOnRequest.value ? " + sorğu ilə olan məhsullar" : ""}`,
+    `Cəmi: ${formatPrice(cartTotal.value)}${hasOnRequest.value ? " + sorğu ilə olan məhsullar" : ""}`,
     name.value ? `Ad: ${name.value}` : null,
     phone.value ? `Telefon: ${phone.value}` : null,
+    zone.value ? `Ərazi: ${zone.value.name}` : null,
     address.value ? `Ünvan: ${address.value}` : null,
+    note.value ? `Qeyd: ${note.value}` : null,
   ]
     .filter((x) => x !== null)
     .join("\n"),
 );
+
+async function submit() {
+  error.value = "";
+  fieldErrors.value = {};
+  if (!online) {
+    window.open(whatsappLink(message.value), "_blank", "noopener");
+    return;
+  }
+  busy.value = true;
+  try {
+    placed.value = await placeOrder(
+      cartLines.value.filter((l) => l.product.price !== null).map((l) => ({ product_id: l.slug, qty: l.qty })),
+      { name: name.value, phone: phone.value, zoneId: zoneId.value, address: address.value, note: note.value },
+    );
+  } catch (e) {
+    const err = e instanceof OrderError ? e : new OrderError("Sifariş göndərilmədi.");
+    error.value = err.message;
+    fieldErrors.value = err.fields;
+  } finally {
+    busy.value = false;
+  }
+}
+
+function finish() {
+  clearCart();
+  placed.value = null;
+  cartOpen.value = false;
+}
 
 const onKey = (e: KeyboardEvent) => e.key === "Escape" && (cartOpen.value = false);
 watch(cartOpen, (open) => {
@@ -40,11 +82,16 @@ watch(cartOpen, (open) => {
   else document.removeEventListener("keydown", onKey);
 });
 onBeforeUnmount(() => document.removeEventListener("keydown", onKey));
+watch(zones, () => {
+  if (!zones.some((z) => z.id === zoneId.value)) zoneId.value = zones[0]?.id ?? "";
+});
 
 function browse() {
   cartOpen.value = false;
   goToSection("kataloq");
 }
+
+const fieldErr = (...keys: string[]) => keys.map((k) => fieldErrors.value[k]).find(Boolean);
 </script>
 
 <template>
@@ -64,7 +111,18 @@ function browse() {
         </div>
         <div class="mx-7 h-px bg-line" />
 
-        <div v-if="cartLines.length === 0" class="flex flex-1 flex-col items-center justify-center gap-6 px-10 text-center">
+        <div v-if="placed" class="flex flex-1 flex-col items-center justify-center gap-5 px-10 text-center" role="status">
+          <span class="foil-fill grid size-14 place-items-center rounded-full text-ink"><Check class="size-6" :stroke-width="1.6" /></span>
+          <p class="display text-[2rem]">Sifarişiniz qəbul olundu</p>
+          <p class="text-ink-soft">
+            Sifariş kodu: <b class="tabular-nums text-ink">{{ placed.code }}</b><br />
+            Cəmi: <span class="tabular-nums">{{ formatPrice(placed.total_minor / 100) }}</span>. Təsdiq üçün tezliklə zəng edəcəyik.
+          </p>
+          <a :href="whatsappLink(message)" target="_blank" rel="noopener noreferrer" class="btn btn-line">WhatsApp-da yazın</a>
+          <button type="button" class="btn btn-ink" @click="finish">Bağla</button>
+        </div>
+
+        <div v-else-if="cartLines.length === 0" class="flex flex-1 flex-col items-center justify-center gap-6 px-10 text-center">
           <p class="display text-2xl">Səbət hələ boşdur</p>
           <p class="text-ink-soft">Kataloqdan bəyəndiyiniz əsəri seçin, burada sizi gözləyəcək.</p>
           <button type="button" class="btn btn-ink" @click="browse">Kataloqa keçin</button>
@@ -97,36 +155,55 @@ function browse() {
                     </button>
                   </div>
                   <p class="tabular-nums text-[0.95rem]">
-                    {{ l.product.price === null ? formatPrice(null) : `${l.product.price * l.qty} ₼` }}
+                    {{ l.product.price === null ? formatPrice(null) : formatPrice(l.product.price * l.qty) }}
                   </p>
                 </div>
               </div>
             </li>
           </TransitionGroup>
 
-          <form class="space-y-5 bg-wash px-7 pb-7 pt-6" @submit.prevent>
-            <div class="grid gap-4">
+          <form class="space-y-4 bg-wash px-7 pb-7 pt-6" novalidate @submit.prevent="submit">
+            <div class="grid gap-3">
               <label class="block">
-                <span class="smallcaps text-[0.62rem] text-silver-ink">Adınız</span>
-                <input id="cart-name" v-model="name" autocomplete="name" class="field" />
+                <span class="smallcaps text-[0.62rem] text-silver-ink">Ad və soyad</span>
+                <input id="cart-name" v-model="name" autocomplete="name" required class="field" :aria-invalid="!!fieldErr('contact_first_name', 'contact_name')" />
+                <span v-if="fieldErr('contact_first_name', 'contact_name')" class="mt-1 block text-xs text-[#a2362b]">Adınızı hərflərlə yazın.</span>
               </label>
               <label class="block">
                 <span class="smallcaps text-[0.62rem] text-silver-ink">Telefon</span>
-                <input id="cart-phone" v-model="phone" type="tel" inputmode="tel" autocomplete="tel" class="field" />
+                <input id="cart-phone" v-model="phone" type="tel" inputmode="tel" autocomplete="tel" required class="field" placeholder="+994 50 000 00 00" :aria-invalid="!!fieldErr('contact_phone')" />
+                <span v-if="fieldErr('contact_phone')" class="mt-1 block text-xs text-[#a2362b]">Nömrəni rəqəmlərlə yazın, məsələn +994 50 123 45 67.</span>
+              </label>
+              <label v-if="online && zones.length" class="block">
+                <span class="smallcaps text-[0.62rem] text-silver-ink">Çatdırılma ərazisi</span>
+                <select id="cart-zone" v-model="zoneId" class="field">
+                  <option v-for="z in zones" :key="z.id" :value="z.id">{{ z.name }}{{ z.fee ? ` · ${formatPrice(z.fee)}` : "" }}</option>
+                </select>
               </label>
               <label class="block">
-                <span class="smallcaps text-[0.62rem] text-silver-ink">Çatdırılma ünvanı</span>
-                <input id="cart-address" v-model="address" autocomplete="street-address" class="field" />
+                <span class="smallcaps text-[0.62rem] text-silver-ink">Ünvan (istəyə görə)</span>
+                <input id="cart-address" v-model="address" autocomplete="street-address" class="field" :aria-invalid="!!fieldErr('address_line')" />
+                <span v-if="fieldErr('address_line')" class="mt-1 block text-xs text-[#a2362b]">Küçə və evi yazın, ya da boş saxlayın: zəng edib soruşacağıq.</span>
+              </label>
+              <label class="block">
+                <span class="smallcaps text-[0.62rem] text-silver-ink">Qeyd (istəyə görə)</span>
+                <input id="cart-note" v-model="note" maxlength="500" class="field" />
               </label>
             </div>
-            <div class="flex items-baseline justify-between border-t border-line pt-5">
+            <div class="flex items-baseline justify-between border-t border-line pt-4">
               <span class="text-ink-soft">Cəmi</span>
               <span class="text-[1.5rem] font-medium tabular-nums">
-                {{ cartTotal }} ₼<span v-if="hasOnRequest" class="ml-2 align-middle text-xs font-normal text-silver-ink">+ sorğu ilə</span>
+                {{ formatPrice(cartTotal + (online && zone ? zone.fee : 0)) }}<span v-if="hasOnRequest" class="ml-2 align-middle text-xs font-normal text-silver-ink">+ sorğu ilə</span>
               </span>
             </div>
-            <a :href="whatsappLink(message)" target="_blank" rel="noopener noreferrer" class="btn btn-ink w-full">
-              Sifarişi WhatsApp-a göndərin
+            <p v-if="online && zone && zone.fee" class="-mt-2 text-right text-xs text-silver-ink">Çatdırılma daxil: {{ formatPrice(zone.fee) }}</p>
+            <p v-if="hasOnRequest && online" class="text-xs text-silver-ink">Qiyməti sorğu ilə olan məhsullar sifarişə daxil edilmir; onlar üçün WhatsApp ilə yazın.</p>
+            <p v-if="error" role="alert" class="text-sm text-[#a2362b]">{{ error }}</p>
+            <button type="submit" class="btn btn-ink w-full" :disabled="busy || !name.trim() || !phone.trim()">
+              {{ busy ? "Göndərilir…" : online ? "Sifarişi göndərin" : "Sifarişi WhatsApp-a göndərin" }}
+            </button>
+            <a v-if="online" :href="whatsappLink(message)" target="_blank" rel="noopener noreferrer" class="block text-center text-[0.85rem] text-ink-soft underline">
+              və ya WhatsApp ilə sifariş edin
             </a>
             <p class="text-center text-[0.8rem] text-silver-ink">
               Sifarişi təsdiqləmək üçün sizə zəng edəcəyik. {{ site.phoneDisplay }}

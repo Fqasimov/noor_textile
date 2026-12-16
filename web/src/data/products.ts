@@ -63,7 +63,11 @@ function toProduct(p: ApiProduct, inStock: boolean): Product {
   };
 }
 
+export type Zone = { id: string; name: string; fee: number };
+
 export const categories = reactive<Category[]>([]);
+/** Delivery areas, with the fee in AZN. */
+export const zones = reactive<Zone[]>([]);
 export const products = reactive<Product[]>([]);
 /** "bundled" until the live catalogue has loaded. */
 export const catalogueSource = ref<"bundled" | "live">("bundled");
@@ -76,11 +80,12 @@ function apply(data: ApiCatalogue) {
     ...data.products.map((p) => toProduct(p, p.in_stock !== false)),
     ...(data.unavailable ?? []).map((p) => toProduct(p, false)),
   );
+  if (data.zones?.length) zones.splice(0, zones.length, ...data.zones.map((z) => ({ id: z.id, name: az(z.name), fee: z.fee_minor / 100 })));
 }
 
 apply(fallbackCatalogue);
 
-const API = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, "");
+export const API = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, "");
 
 let loading: Promise<void> | null = null;
 
@@ -110,5 +115,5 @@ export function getProduct(slug: string) {
 }
 
 export function formatPrice(price: number | null) {
-  return price === null ? "Qiymət sorğu ilə" : `${Number.isInteger(price) ? price : price.toFixed(2)} ₼`;
+  return price === null ? "Qiymət sorğu ilə" : `${Number.isInteger(Math.round(price * 100) / 100) ? Math.round(price) : price.toFixed(2)} ₼`;
 }
