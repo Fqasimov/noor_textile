@@ -1,0 +1,810 @@
+{
+  "_": "The catalogue — the one written copy. Edit here, run `npm run sync` at the repository root. See shared/README.md.",
+  "_truth": "The DATABASE is the authority once seeded. /api/catalogue serves what the shop has set in the admin panel; this file seeds a fresh database and is the bundled fallback the website and app show with no connection.",
+  "_money": "price_minor is qəpik: 10000 is 100.00 AZN. null means price on request: shown, never orderable, until a price is set.",
+  "_images": "images[0] is the main photograph, the rest are the gallery. Files live in shared/products/ and are named after the product id.",
+  "categories": [
+    {
+      "id": "yastiq",
+      "sort": 10,
+      "names": {
+        "az": "Dekorativ yastıqlar",
+        "ru": "Декоративные подушки",
+        "en": "Decorative Cushions"
+      }
+    },
+    {
+      "id": "sufre",
+      "sort": 20,
+      "names": {
+        "az": "Süfrə və rannerlər",
+        "ru": "Скатерти и раннеры",
+        "en": "Tablecloths & Runners"
+      }
+    },
+    {
+      "id": "salfet",
+      "sort": 30,
+      "names": {
+        "az": "Salfetlər",
+        "ru": "Салфетки",
+        "en": "Napkins"
+      }
+    },
+    {
+      "id": "usaq",
+      "sort": 40,
+      "names": {
+        "az": "Uşaq otağı",
+        "ru": "Детская",
+        "en": "Kids' Room"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "xosrov-ve-sirin",
+      "category_id": "yastiq",
+      "price_minor": 10000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": true,
+      "cutout": false,
+      "sort": 10,
+      "images": [
+        "xosrov-ve-sirin.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Xosrov və Şirin",
+          "description": "Nizami Gəncəvinin «Xosrov və Şirin» poemasından ilhamlanan miniatür səhnə. Göy kətan fonda qızılı haşiyə, bağ, gül kolu və iki qəhrəman — incə tikmə ilə.",
+          "unit_label": "40 × 50 sm",
+          "color": "Göy"
+        },
+        "ru": {
+          "name": "Хосров и Ширин",
+          "description": "Миниатюра по мотивам поэмы Низами Гянджеви «Хосров и Ширин»: золотая кайма, сад, розовый куст и два героя — тонкая вышивка на синем льне.",
+          "unit_label": "40 × 50 см",
+          "color": "Синий"
+        },
+        "en": {
+          "name": "Khosrow and Shirin",
+          "description": "A miniature scene inspired by Nizami Ganjavi's poem «Khosrow and Shirin». A gold border, a garden, a rose bush and the two heroes, finely embroidered on blue linen.",
+          "unit_label": "40 × 50 cm",
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "id": "gollu",
+      "category_id": "yastiq",
+      "price_minor": 7500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 20,
+      "images": [
+        "gollu.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Göllü",
+          "description": "Azərbaycan xalçalarının «göl» medalyonu məxmər paneldə. Çiçəkli haşiyə, qızılı kontur və ucunda kiçik qotaz.",
+          "unit_label": "45 × 50 sm",
+          "color": "Qəhvəyi, xardalı"
+        },
+        "ru": {
+          "name": "Гёллю",
+          "description": "Медальон «гёль» азербайджанских ковров на бархатной панели: цветочная кайма, золотой контур и маленькая кисточка.",
+          "unit_label": "45 × 50 см",
+          "color": "Коричневый, горчичный"
+        },
+        "en": {
+          "name": "Göllü",
+          "description": "The göl medallion of Azerbaijani carpets on a velvet panel, with a floral border, a gold outline and a small tassel at the tip.",
+          "unit_label": "45 × 50 cm",
+          "color": "Brown, mustard"
+        }
+      }
+    },
+    {
+      "id": "sirvan-kilim",
+      "category_id": "yastiq",
+      "price_minor": 6000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 30,
+      "images": [
+        "sirvan-kilim.jpg",
+        "sirvan-kilim-2.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Şirvan Kilim",
+          "description": "Şirvan kilimlərinin həndəsi dili: qarmaqlı medalyonlar, romblar və «axar» haşiyə — tünd qırmızı parça üzərində.",
+          "unit_label": "45 × 45 sm",
+          "color": "Qırmızı"
+        },
+        "ru": {
+          "name": "Ширван Килим",
+          "description": "Геометрия ширванских килимов: медальоны с крючками, ромбы и бегущая кайма на тёмно-красной ткани.",
+          "unit_label": "45 × 45 см",
+          "color": "Красный"
+        },
+        "en": {
+          "name": "Shirvan Kilim",
+          "description": "The geometric language of Shirvan kilims: hooked medallions, lozenges and a running border on deep red cloth.",
+          "unit_label": "45 × 45 cm",
+          "color": "Red"
+        }
+      }
+    },
+    {
+      "id": "qarabag-atlari",
+      "category_id": "yastiq",
+      "price_minor": 5500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 40,
+      "images": [
+        "qarabag-atlari.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Qarabağ atları",
+          "description": "Romb çərçivədə şahə qalxan Qarabağ atı və künclərdə çapan atlar. Bej fonda terrakota və yaşıl tikmə.",
+          "unit_label": "45 × 45 sm",
+          "color": "Bej"
+        },
+        "ru": {
+          "name": "Карабахские скакуны",
+          "description": "Вздыбленный карабахский скакун в ромбе и скачущие кони по углам. Терракотовая и зелёная вышивка на бежевом.",
+          "unit_label": "45 × 45 см",
+          "color": "Бежевый"
+        },
+        "en": {
+          "name": "Karabakh Horses",
+          "description": "A rearing Karabakh horse in a lozenge frame, with galloping horses in the corners. Terracotta and green embroidery on beige.",
+          "unit_label": "45 × 45 cm",
+          "color": "Beige"
+        }
+      }
+    },
+    {
+      "id": "nar-agaci",
+      "category_id": "yastiq",
+      "price_minor": 7000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 50,
+      "images": [
+        "nar-agaci.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Nar ağacı",
+          "description": "Bolluq və bərəkət rəmzi olan nar ağacı — xardalı fonda qırmızı nar və yaşıl yarpaqlar.",
+          "unit_label": "45 × 45 sm",
+          "color": "Xardalı"
+        },
+        "ru": {
+          "name": "Гранатовое дерево",
+          "description": "Гранатовое дерево — символ изобилия: красные плоды и зелёные листья на горчичной ткани.",
+          "unit_label": "45 × 45 см",
+          "color": "Горчичный"
+        },
+        "en": {
+          "name": "Pomegranate Tree",
+          "description": "The pomegranate tree, a symbol of plenty: red fruit and green leaves on mustard cloth.",
+          "unit_label": "45 × 45 cm",
+          "color": "Mustard"
+        }
+      }
+    },
+    {
+      "id": "rengberenq-zolaqli",
+      "category_id": "yastiq",
+      "price_minor": 8000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 60,
+      "images": [
+        "rengberenq-zolaqli.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Rəngbərəng zolaqlı",
+          "description": "Palaz ritmində zolaqlar, hər zolaqda öz naxışı və rəngli qotazlar. Qonaq otağına isti aksent.",
+          "unit_label": "45 × 50 sm",
+          "color": "Rəngbərəng"
+        },
+        "ru": {
+          "name": "Разноцветные полосы",
+          "description": "Полосы в ритме паласа, у каждой свой узор, и цветные кисточки. Тёплый акцент для гостиной.",
+          "unit_label": "45 × 50 см",
+          "color": "Разноцветный"
+        },
+        "en": {
+          "name": "Multicoloured Stripes",
+          "description": "Stripes in the rhythm of a palaz rug, each with its own pattern, finished with coloured tassels. A warm accent for the living room.",
+          "unit_label": "45 × 50 cm",
+          "color": "Multicoloured"
+        }
+      }
+    },
+    {
+      "id": "heyvan-naxislari",
+      "category_id": "yastiq",
+      "price_minor": 6500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 70,
+      "images": [
+        "heyvan-naxislari.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Heyvan naxışları",
+          "description": "Qədim qayaüstü təsvirləri xatırladan quşlar, keçilər və həyat ağacı — narıncı fonda kvadrat panellərdə.",
+          "unit_label": "45 × 45 sm",
+          "color": "Narıncı"
+        },
+        "ru": {
+          "name": "Анималистичные мотивы",
+          "description": "Птицы, козы и древо жизни, напоминающие древние наскальные рисунки, в квадратных панелях на оранжевой ткани.",
+          "unit_label": "45 × 45 см",
+          "color": "Оранжевый"
+        },
+        "en": {
+          "name": "Animal Motifs",
+          "description": "Birds, goats and the tree of life, recalling ancient rock carvings, in square panels on orange cloth.",
+          "unit_label": "45 × 45 cm",
+          "color": "Orange"
+        }
+      }
+    },
+    {
+      "id": "uzun-narinci",
+      "category_id": "yastiq",
+      "price_minor": 9000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 80,
+      "images": [
+        "uzun-narinci.jpg",
+        "uzun-narinci-2.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Uzun yastıq, narıncı",
+          "description": "Panellərdə növbələşən kilim medalyonları, xoruz və keçi təsvirləri. Divan və kreslo üçün uzun format.",
+          "unit_label": null,
+          "color": "Narıncı"
+        },
+        "ru": {
+          "name": "Длинная подушка, оранжевая",
+          "description": "Медальоны килима чередуются с петухами и козами в панелях. Длинный формат для дивана и кресла.",
+          "unit_label": null,
+          "color": "Оранжевый"
+        },
+        "en": {
+          "name": "Long Cushion, Orange",
+          "description": "Kilim medallions alternate with roosters and goats in panels. A long format for sofas and armchairs.",
+          "unit_label": null,
+          "color": "Orange"
+        }
+      }
+    },
+    {
+      "id": "mugan",
+      "category_id": "yastiq",
+      "price_minor": 7000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 90,
+      "images": [
+        "mugan.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Muğan",
+          "description": "Muğan xalçalarının ornamental haşiyəsi zeytuni fonda — xalça və məxmər yastıqlarla mükəmməl uyğunluq.",
+          "unit_label": null,
+          "color": "Zeytuni"
+        },
+        "ru": {
+          "name": "Муган",
+          "description": "Орнаментальная кайма муганских ковров на оливковой ткани — к коврам и бархатным подушкам.",
+          "unit_label": null,
+          "color": "Оливковый"
+        },
+        "en": {
+          "name": "Mughan",
+          "description": "The ornamental border of Mughan carpets on olive cloth, at home beside carpets and velvet cushions.",
+          "unit_label": null,
+          "color": "Olive"
+        }
+      }
+    },
+    {
+      "id": "tund-sari-ornament",
+      "category_id": "yastiq",
+      "price_minor": 7500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 100,
+      "images": [
+        "tund-sari-ornament.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Tünd sarı ornament",
+          "description": "Mərkəzi medalyon və zərif haşiyə — iki tonlu parça, künclərdə qotazlar.",
+          "unit_label": "45 × 45 sm",
+          "color": "Tünd sarı, zeytuni"
+        },
+        "ru": {
+          "name": "Тёмно-жёлтый орнамент",
+          "description": "Центральный медальон и тонкая кайма на двухцветной ткани, кисточки по углам.",
+          "unit_label": "45 × 45 см",
+          "color": "Тёмно-жёлтый, оливковый"
+        },
+        "en": {
+          "name": "Dark Yellow Ornament",
+          "description": "A central medallion and a fine border on two-tone cloth, with tassels at the corners.",
+          "unit_label": "45 × 45 cm",
+          "color": "Dark yellow, olive"
+        }
+      }
+    },
+    {
+      "id": "terrakota-medalyon",
+      "category_id": "yastiq",
+      "price_minor": 7000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 110,
+      "images": [
+        "terrakota-medalyon.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Terrakota medalyon",
+          "description": "Ağ fonda terrakota rəngli dairəvi medalyon. Bağ və terras mebeli üçün yüngül, sakit aksent.",
+          "unit_label": null,
+          "color": "Bej"
+        },
+        "ru": {
+          "name": "Терракотовый медальон",
+          "description": "Круглый терракотовый медальон на белом. Лёгкий спокойный акцент для садовой мебели и террасы.",
+          "unit_label": null,
+          "color": "Бежевый"
+        },
+        "en": {
+          "name": "Terracotta Medallion",
+          "description": "A round terracotta medallion on white. A light, quiet accent for garden and terrace furniture.",
+          "unit_label": null,
+          "color": "Beige"
+        }
+      }
+    },
+    {
+      "id": "gul-celengi",
+      "category_id": "yastiq",
+      "price_minor": 7000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 120,
+      "images": [
+        "gul-celengi.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Gül çələngi",
+          "description": "Qara fonda rəngarəng gül çələngi, mərkəzdə qadın portreti olan medalyon.",
+          "unit_label": "45 × 45 sm",
+          "color": "Qara"
+        },
+        "ru": {
+          "name": "Цветочный венок",
+          "description": "Яркий цветочный венок на чёрном вокруг медальона с женским портретом.",
+          "unit_label": "45 × 45 см",
+          "color": "Чёрный"
+        },
+        "en": {
+          "name": "Flower Wreath",
+          "description": "A colourful flower wreath on black, around a medallion with a woman's portrait.",
+          "unit_label": "45 × 45 cm",
+          "color": "Black"
+        }
+      }
+    },
+    {
+      "id": "palm-summer",
+      "category_id": "yastiq",
+      "price_minor": null,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 130,
+      "images": [
+        "palm-summer.jpg",
+        "palm-summer-2.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Palm Summer",
+          "description": "Yay kolleksiyası: bej parçada göy palma yarpaqları. Bağ və terras üçün təravətli seçim.",
+          "unit_label": null,
+          "color": "Bej, göy"
+        },
+        "ru": {
+          "name": "Palm Summer",
+          "description": "Летняя коллекция: синие пальмовые листья на бежевой ткани. Свежий выбор для сада и террасы.",
+          "unit_label": null,
+          "color": "Бежевый, синий"
+        },
+        "en": {
+          "name": "Palm Summer",
+          "description": "Summer collection: blue palm fronds on beige cloth. A fresh choice for garden and terrace.",
+          "unit_label": null,
+          "color": "Beige, blue"
+        }
+      }
+    },
+    {
+      "id": "palma",
+      "category_id": "yastiq",
+      "price_minor": null,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 140,
+      "images": [
+        "palma.jpg",
+        "palma-2.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Palma",
+          "description": "Boz kətan üzərində tək palma ağacı və tünd göy kant. Palm Summer ilə dəst kimi.",
+          "unit_label": null,
+          "color": "Boz kətan, tünd göy"
+        },
+        "ru": {
+          "name": "Пальма",
+          "description": "Одна пальма на сером льне с тёмно-синим кантом. В комплекте с Palm Summer.",
+          "unit_label": null,
+          "color": "Серый лён, тёмно-синий"
+        },
+        "en": {
+          "name": "Palm",
+          "description": "A single palm tree on grey linen with navy piping. Pairs with Palm Summer.",
+          "unit_label": null,
+          "color": "Grey linen, navy"
+        }
+      }
+    },
+    {
+      "id": "gul-qabi",
+      "category_id": "sufre",
+      "price_minor": 28000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 150,
+      "images": [
+        "gul-qabi.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Gül Qabı",
+          "description": "Böyük ailə süfrəsi üçün ağ süfrə: rəngli çiçək və ərəbüsk tikməsi. Bayram və qonaq masaları üçün.",
+          "unit_label": "160 × 250 sm",
+          "color": "Ağ"
+        },
+        "ru": {
+          "name": "Цветочная ваза",
+          "description": "Белая скатерть для большого семейного стола с цветной вышивкой цветов и арабесок. Для праздников и гостей.",
+          "unit_label": "160 × 250 см",
+          "color": "Белый"
+        },
+        "en": {
+          "name": "Flower Vase",
+          "description": "A white tablecloth for the big family table, with colourful floral and arabesque embroidery. For holidays and guests.",
+          "unit_label": "160 × 250 cm",
+          "color": "White"
+        }
+      }
+    },
+    {
+      "id": "sirvan-kilim-ranner",
+      "category_id": "sufre",
+      "price_minor": 19000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 160,
+      "images": [
+        "sirvan-kilim-ranner.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Şirvan Kilim ranner",
+          "description": "Şirvan kilim medalyonları ilə ranner süfrə, uclarında rəngli qotazlar.",
+          "unit_label": "45 × 130 sm",
+          "color": "Ağ, qırmızı"
+        },
+        "ru": {
+          "name": "Раннер Ширван Килим",
+          "description": "Раннер с медальонами ширванского килима и цветными кисточками на концах.",
+          "unit_label": "45 × 130 см",
+          "color": "Белый, красный"
+        },
+        "en": {
+          "name": "Shirvan Kilim Runner",
+          "description": "A table runner with Shirvan kilim medallions and coloured tassels at both ends.",
+          "unit_label": "45 × 130 cm",
+          "color": "White, red"
+        }
+      }
+    },
+    {
+      "id": "qedim-gence",
+      "category_id": "sufre",
+      "price_minor": 45000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 170,
+      "images": [
+        "qedim-gence.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Qədim Gəncə",
+          "description": "Qədim Gəncə naxışları ilə uzun ranner süfrə. Böyük açıq hava masaları üçün.",
+          "unit_label": "En 50 sm",
+          "color": "Bej"
+        },
+        "ru": {
+          "name": "Древняя Гянджа",
+          "description": "Длинный раннер с узорами древней Гянджи для больших столов на открытом воздухе.",
+          "unit_label": "Ширина 50 см",
+          "color": "Бежевый"
+        },
+        "en": {
+          "name": "Old Ganja",
+          "description": "A long table runner with patterns of old Ganja, for large outdoor tables.",
+          "unit_label": "Width 50 cm",
+          "color": "Beige"
+        }
+      }
+    },
+    {
+      "id": "firuze-sufre-xalca",
+      "category_id": "sufre",
+      "price_minor": 25000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 180,
+      "images": [
+        "firuze-sufre-xalca.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Firuzə süfrə-xalça",
+          "description": "Firuzəyi parçada qızılı ornament və qotazlı kənarlar. Novruz xonçası və bayram masası üçün.",
+          "unit_label": "Ø 70 sm",
+          "color": "Göy"
+        },
+        "ru": {
+          "name": "Бирюзовая салфетка-ковёр",
+          "description": "Золотой орнамент на бирюзовой ткани с кисточками по краю. Для новрузовского хончи и праздничного стола.",
+          "unit_label": "Ø 70 см",
+          "color": "Синий"
+        },
+        "en": {
+          "name": "Turquoise Table Mat",
+          "description": "Gold ornament on turquoise cloth with tasselled edges. For the Novruz khoncha and the holiday table.",
+          "unit_label": "Ø 70 cm",
+          "color": "Blue"
+        }
+      }
+    },
+    {
+      "id": "xari-bulbul",
+      "category_id": "sufre",
+      "price_minor": 14000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 190,
+      "images": [
+        "xari-bulbul.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Xarı Bülbül",
+          "description": "Qarabağın rəmzi xarı bülbül çiçəyi bej süfrə-xalçada — dairəvi masaların mərkəzi üçün.",
+          "unit_label": "Ø 60 sm",
+          "color": "Bej"
+        },
+        "ru": {
+          "name": "Хары бюльбюль",
+          "description": "Цветок хары бюльбюль, символ Карабаха, на бежевой салфетке-ковре для центра круглого стола.",
+          "unit_label": "Ø 60 см",
+          "color": "Бежевый"
+        },
+        "en": {
+          "name": "Khari Bulbul",
+          "description": "The khari bulbul flower, the symbol of Karabakh, on a beige table mat for the centre of a round table.",
+          "unit_label": "Ø 60 cm",
+          "color": "Beige"
+        }
+      }
+    },
+    {
+      "id": "ag-sufre-xalcasi",
+      "category_id": "sufre",
+      "price_minor": 12000,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": true,
+      "sort": 200,
+      "images": [
+        "ag-sufre-xalcasi.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Ağ süfrə xalçası",
+          "description": "Oval ağ süfrə xalçası, kənarı boyunca yaşıl çiçəkli çələng tikməsi.",
+          "unit_label": null,
+          "color": "Ağ"
+        },
+        "ru": {
+          "name": "Белая салфетка-ковёр",
+          "description": "Овальная белая салфетка-ковёр с вышитым зелёным цветочным венком по краю.",
+          "unit_label": null,
+          "color": "Белый"
+        },
+        "en": {
+          "name": "White Table Mat",
+          "description": "An oval white table mat with a green floral wreath embroidered around the edge.",
+          "unit_label": null,
+          "color": "White"
+        }
+      }
+    },
+    {
+      "id": "salfet-tund-sari",
+      "category_id": "salfet",
+      "price_minor": 1500,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 210,
+      "images": [
+        "salfet-tund-sari.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Salfet, tünd sarı",
+          "description": "Tikməli parça salfet. Qiymət bir ədəd üçündür — dəstləri süfrələrlə birlikdə sifariş edin.",
+          "unit_label": "50 × 50 sm",
+          "color": "Tünd sarı"
+        },
+        "ru": {
+          "name": "Салфетка, тёмно-жёлтая",
+          "description": "Вышитая тканевая салфетка. Цена за одну штуку; комплекты заказывайте вместе со скатертями.",
+          "unit_label": "50 × 50 см",
+          "color": "Тёмно-жёлтый"
+        },
+        "en": {
+          "name": "Napkin, Dark Yellow",
+          "description": "An embroidered cloth napkin. The price is for one piece; order sets together with tablecloths.",
+          "unit_label": "50 × 50 cm",
+          "color": "Dark yellow"
+        }
+      }
+    },
+    {
+      "id": "usaq-otagi-desti",
+      "category_id": "usaq",
+      "price_minor": null,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 220,
+      "images": [
+        "usaq-otagi-desti.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Uşaq otağı dəsti",
+          "description": "Rahatlıq, yumşaqlıq və gözəl detallar bir arada: dovşan tikməli yastıq üzü, ulduzlu mələfələr, xalat və dəsmallar.",
+          "unit_label": null,
+          "color": null
+        },
+        "ru": {
+          "name": "Набор для детской",
+          "description": "Уют, мягкость и красивые детали: наволочка с вышитым зайчиком, простыни со звёздами, халат и полотенца.",
+          "unit_label": null,
+          "color": null
+        },
+        "en": {
+          "name": "Kids' Room Set",
+          "description": "Comfort, softness and lovely details in one: a bunny-embroidered pillowcase, star-print sheets, a robe and towels.",
+          "unit_label": null,
+          "color": null
+        }
+      }
+    },
+    {
+      "id": "usaq-dekorativ-yastiqlar",
+      "category_id": "usaq",
+      "price_minor": null,
+      "unit_kind": "pc",
+      "unit_qty": 1,
+      "is_popular": false,
+      "cutout": false,
+      "sort": 230,
+      "images": [
+        "usaq-dekorativ-yastiqlar.jpg"
+      ],
+      "translations": {
+        "az": {
+          "name": "Uşaq dekorativ yastıqları",
+          "description": "Ulduz, fil, maşın, dovşan və nağıl qəhrəmanları — uşaq otağı üçün tikməli dekorativ yastıqlar.",
+          "unit_label": null,
+          "color": null
+        },
+        "ru": {
+          "name": "Декоративные подушки для детей",
+          "description": "Звёзды, слоник, машинка, зайчики и сказочные герои — вышитые декоративные подушки для детской.",
+          "unit_label": null,
+          "color": null
+        },
+        "en": {
+          "name": "Kids' Decorative Cushions",
+          "description": "Stars, an elephant, a car, bunnies and fairy-tale heroes: embroidered decorative cushions for the kids' room.",
+          "unit_label": null,
+          "color": null
+        }
+      }
+    }
+  ],
+  "_sort": "Products are served ordered by sort alone across all categories, so the numbers increase down the whole list."
+}

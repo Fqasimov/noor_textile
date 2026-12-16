@@ -2,7 +2,7 @@ import { createMemoryHistory, createRouter, createWebHistory } from "vue-router"
 import HomeView from "./views/HomeView.vue";
 import ProductView from "./views/ProductView.vue";
 import NotFoundView from "./views/NotFoundView.vue";
-import { getProduct } from "./data/products";
+import { getProduct, loadCatalogue } from "./data/products";
 
 const HEADER_OFFSET = 80;
 
@@ -15,7 +15,12 @@ export const router = createRouter({
       path: "/kataloq/:slug",
       name: "product",
       component: ProductView,
-      beforeEnter: (to) => (getProduct(String(to.params.slug)) ? true : { name: "not-found", params: { path: [] } }),
+      // A product added in the admin panel is not in the bundled copy: wait for the live catalogue before calling it missing.
+      beforeEnter: async (to) => {
+        if (getProduct(String(to.params.slug))) return true;
+        await loadCatalogue();
+        return getProduct(String(to.params.slug)) ? true : { name: "not-found", params: { path: [] } };
+      },
     },
     { path: "/:path(.*)*", name: "not-found", component: NotFoundView },
   ],

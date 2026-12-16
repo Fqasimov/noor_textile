@@ -9,7 +9,7 @@ import {
   RING_CENTERS,
   RING_CY,
   TEXTILE,
-} from "../../src/logo/logo-paths";
+} from "../../web/src/logo/logo-paths";
 
 /*
  * The site intro as a video (src/components/IntroOverlay.vue uses the same timings):

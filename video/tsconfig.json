@@ -8,5 +8,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["src", "../src/logo"]
+  "include": ["src", "../web/src/logo"]
 }

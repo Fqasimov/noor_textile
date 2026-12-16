@@ -9,3 +9,6 @@ dist
 dist-artifact
 video/node_modules
 video/out
+# Photograph copies made by `npm run sync`; shared/products is the only copy.
+web/public/images/products/
+app/assets/products/*.jpg
